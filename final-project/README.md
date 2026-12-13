@@ -104,7 +104,7 @@ The 2B reader is about a quarter faster (9.9 s against 13.1 s of reading per ima
 ### Demo
 ![Scan demo](demo/scan.gif)
 
-Demo video: to be added.
+Demo video: [https://youtu.be/IplBvf5qSKs](https://youtu.be/IplBvf5qSKs)
 
 ## Discussion
 - Strengths: the budget held on held-out photos and on unseen library sections; almost all lost accuracy is in one stage, so there is a clear place to improve.
