@@ -1,0 +1,153 @@
+{
+  "primary": "crc (shelf-level conformal risk control on the wrong-confident rate)",
+  "scope": "labelled",
+  "model": {
+    "w": [
+      6.2272520588106515,
+      4.580317431069529,
+      7.486748826978343
+    ],
+    "b": -11.162497775728884,
+    "features": [
+      "score/100",
+      "margin/100",
+      "reader_conf"
+    ]
+  },
+  "dev_decisions": 1738,
+  "calib_decisions": 2090,
+  "delta": 0.1,
+  "sequence_start": 0.999,
+  "hand_set_calib": {
+    "coverage": 0.6282296650717704,
+    "accepted": 1313,
+    "selective_risk": 0.01827875095201828
+  },
+  "rules": [
+    {
+      "alpha": 0.02,
+      "file": "/content/drive/MyDrive/shelf-study/runs/risk_a0.02.json",
+      "calibration": {
+        "lambda": 0.923,
+        "accepted": 1372,
+        "errors": 20,
+        "ucb": 0.019661481600291738,
+        "alpha": 0.02,
+        "delta": 0.1,
+        "n": 2090,
+        "coverage": 0.6564593301435406,
+        "start": 0.999
+      },
+      "test": {
+        "coverage": 0.6365914786967418,
+        "accepted": 1270,
+        "selective_risk": 0.007874015748031496,
+        "held": true
+      },
+      "crc": {
+        "file": "/content/drive/MyDrive/shelf-study/runs/risk_crc_a0.02.json",
+        "calibration": {
+          "lambda": 0.946,
+          "bound": 0.018130949825036095,
+          "mean_shelf_loss": 0.00503936248936991,
+          "coverage": 0.615311004784689,
+          "alpha": 0.02,
+          "shelves": 75,
+          "method": "crc-shelf"
+        },
+        "test": {
+          "mean_shelf_wcr": 0.001542541820319598,
+          "coverage": 0.5854636591478697,
+          "pooled_wcr": 0.0020050125313283208,
+          "held": true
+        }
+      }
+    },
+    {
+      "alpha": 0.05,
+      "file": "/content/drive/MyDrive/shelf-study/runs/risk_a0.05.json",
+      "calibration": {
+        "lambda": 0.663,
+        "accepted": 1670,
+        "errors": 71,
+        "ucb": 0.04955897552329374,
+        "alpha": 0.05,
+        "delta": 0.1,
+        "n": 2090,
+        "coverage": 0.7990430622009569,
+        "start": 0.999
+      },
+      "test": {
+        "coverage": 0.7814536340852131,
+        "accepted": 1559,
+        "selective_risk": 0.04361770365618987,
+        "held": true
+      },
+      "crc": {
+        "file": "/content/drive/MyDrive/shelf-study/runs/risk_crc_a0.05.json",
+        "calibration": {
+          "lambda": 0.694,
+          "bound": 0.04982523823100912,
+          "mean_shelf_loss": 0.03715624140742257,
+          "coverage": 0.7899521531100478,
+          "alpha": 0.05,
+          "shelves": 75,
+          "method": "crc-shelf"
+        },
+        "test": {
+          "mean_shelf_wcr": 0.034191613107455804,
+          "coverage": 0.7739348370927318,
+          "pooled_wcr": 0.03107769423558897,
+          "held": true
+        }
+      }
+    },
+    {
+      "alpha": 0.1,
+      "file": "/content/drive/MyDrive/shelf-study/runs/risk_a0.1.json",
+      "calibration": {
+        "lambda": 0.185,
+        "accepted": 1840,
+        "errors": 167,
+        "ucb": 0.09994472496353397,
+        "alpha": 0.1,
+        "delta": 0.1,
+        "n": 2090,
+        "coverage": 0.8803827751196173,
+        "start": 0.999
+      },
+      "test": {
+        "coverage": 0.8761904761904762,
+        "accepted": 1748,
+        "selective_risk": 0.10240274599542334,
+        "held": false
+      },
+      "crc": {
+        "file": "/content/drive/MyDrive/shelf-study/runs/risk_crc_a0.1.json",
+        "calibration": {
+          "lambda": 0.333,
+          "bound": 0.09893633886023451,
+          "mean_shelf_loss": 0.08692215671170431,
+          "coverage": 0.8622009569377991,
+          "alpha": 0.1,
+          "shelves": 75,
+          "method": "crc-shelf"
+        },
+        "test": {
+          "mean_shelf_wcr": 0.08377482255951021,
+          "coverage": 0.849624060150376,
+          "pooled_wcr": 0.07167919799498747,
+          "held": true
+        }
+      }
+    }
+  ],
+  "hand_set_test": {
+    "coverage": 0.6165413533834586,
+    "accepted": 1230,
+    "selective_risk": 0.01869918699186992,
+    "mean_shelf_wcr": 0.013260454849768472
+  },
+  "test_curve_aurc": 0.012884240294921008,
+  "calib_aurc": 0.015310797890658801
+}

@@ -1,0 +1,151 @@
+Paired comparisons on the 2,017 test books (CRC 5% rule unless noted), from notebook cell 12d.
+b_minus_a is the second file minus the first. The line comparing A6 (whole-shelf listing) under the calibrated rule is not meaningful:
+that rule cannot be applied to A6, so the paper uses the hand-set runs for it (set-level F1 0.45 vs 0.71).
+
+--- hand-set vs calibrated, same reads ---
+{
+  "metric": "zero_tap",
+  "a": "/content/drive/MyDrive/shelf-study/runs/test_o0.jsonl",
+  "b": "/content/drive/MyDrive/shelf-study/runs/test_o0_crc05.jsonl",
+  "a_value": 0.5984134853743183,
+  "b_value": 0.7347545860188398,
+  "b_minus_a": 0.1363,
+  "ci95": [
+    0.1185,
+    0.1536
+  ],
+  "excludes_zero": true
+}
+{
+  "metric": "wrong_confident",
+  "a": "/content/drive/MyDrive/shelf-study/runs/test_o0.jsonl",
+  "b": "/content/drive/MyDrive/shelf-study/runs/test_o0_crc05.jsonl",
+  "a_value": 0.011403073872087258,
+  "b_value": 0.030738720872583045,
+  "b_minus_a": 0.0193,
+  "ci95": [
+    0.0116,
+    0.0282
+  ],
+  "excludes_zero": true
+}
+--- stage losses: segmentation = T - R1, reading = R1 - O0 ---
+{
+  "metric": "zero_tap",
+  "a": "/content/drive/MyDrive/shelf-study/runs/test_r1_crc05.jsonl",
+  "b": "/content/drive/MyDrive/shelf-study/runs/test_t_crc05.jsonl",
+  "a_value": 0.9816559246405553,
+  "b_value": 0.992563212692117,
+  "b_minus_a": 0.0109,
+  "ci95": [
+    0.0058,
+    0.0172
+  ],
+  "excludes_zero": true
+}
+{
+  "metric": "zero_tap",
+  "a": "/content/drive/MyDrive/shelf-study/runs/test_o0_crc05.jsonl",
+  "b": "/content/drive/MyDrive/shelf-study/runs/test_r1_crc05.jsonl",
+  "a_value": 0.7347545860188398,
+  "b_value": 0.9816559246405553,
+  "b_minus_a": 0.2469,
+  "ci95": [
+    0.215,
+    0.2796
+  ],
+  "excludes_zero": true
+}
+--- our reader vs the commercial OCR, and the ablations ---
+{
+  "metric": "zero_tap",
+  "a": "/content/drive/MyDrive/shelf-study/runs/test_c_crc05.jsonl",
+  "b": "/content/drive/MyDrive/shelf-study/runs/test_o0_crc05.jsonl",
+  "a_value": 0.6256817055032227,
+  "b_value": 0.7347545860188398,
+  "b_minus_a": 0.1091,
+  "ci95": [
+    0.0752,
+    0.1459
+  ],
+  "excludes_zero": true
+}
+{
+  "metric": "zero_tap",
+  "a": "/content/drive/MyDrive/shelf-study/runs/test_a3_crc05.jsonl",
+  "b": "/content/drive/MyDrive/shelf-study/runs/test_o0_crc05.jsonl",
+  "a_value": 0.6866633614278632,
+  "b_value": 0.7347545860188398,
+  "b_minus_a": 0.0481,
+  "ci95": [
+    0.0297,
+    0.0667
+  ],
+  "excludes_zero": true
+}
+{
+  "metric": "zero_tap",
+  "a": "/content/drive/MyDrive/shelf-study/runs/test_a4_crc05.jsonl",
+  "b": "/content/drive/MyDrive/shelf-study/runs/test_o0_crc05.jsonl",
+  "a_value": 0.3440753594447199,
+  "b_value": 0.7347545860188398,
+  "b_minus_a": 0.3907,
+  "ci95": [
+    0.3555,
+    0.4291
+  ],
+  "excludes_zero": true
+}
+{
+  "metric": "zero_tap",
+  "a": "/content/drive/MyDrive/shelf-study/runs/test_a1_crc05.jsonl",
+  "b": "/content/drive/MyDrive/shelf-study/runs/test_o0_crc05.jsonl",
+  "a_value": 0.1338621715418939,
+  "b_value": 0.7347545860188398,
+  "b_minus_a": 0.6009,
+  "ci95": [
+    0.5595,
+    0.641
+  ],
+  "excludes_zero": true
+}
+{
+  "metric": "set_f1",
+  "a": "/content/drive/MyDrive/shelf-study/runs/test_a6_crc05.jsonl",
+  "b": "/content/drive/MyDrive/shelf-study/runs/test_o0_crc05.jsonl",
+  "a_value": 0.008264462809917356,
+  "b_value": 0.7982651404193958,
+  "b_minus_a": 0.79,
+  "ci95": [
+    0.7588,
+    0.8276
+  ],
+  "excludes_zero": true
+}
+--- reader size (2B) and crop detail (1024 px) ---
+{
+  "metric": "zero_tap",
+  "a": "/content/drive/MyDrive/shelf-study/runs/test_a7_crc05.jsonl",
+  "b": "/content/drive/MyDrive/shelf-study/runs/test_o0_crc05.jsonl",
+  "a_value": 0.7055032226078334,
+  "b_value": 0.7347545860188398,
+  "b_minus_a": 0.0293,
+  "ci95": [
+    0.0128,
+    0.0472
+  ],
+  "excludes_zero": true
+}
+{
+  "metric": "zero_tap",
+  "a": "/content/drive/MyDrive/shelf-study/runs/test_a8_crc05.jsonl",
+  "b": "/content/drive/MyDrive/shelf-study/runs/test_o0_crc05.jsonl",
+  "a_value": 0.7362419434804165,
+  "b_value": 0.7347545860188398,
+  "b_minus_a": -0.0015,
+  "ci95": [
+    -0.0129,
+    0.0081
+  ],
+  "excludes_zero": false
+}
