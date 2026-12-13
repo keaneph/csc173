@@ -17,7 +17,7 @@ Cataloguing a bookshelf by hand is slow, and existing apps that read a shelf pho
 ## 4. Dataset Plan
 - Source: Library Dataset (Llabrés et al., DAS 2024), a public set of 285 high-resolution shelf photos from a library in Spain, with per-object labels and the library's 15,229-book list as the closed-set catalogue.
 - Classes: not a fixed class list; each spine is matched to one of the 15,229 catalogue books or marked unidentified.
-- Acquisition: public download; the labels are converted by `tools/library_dataset.py` (6,344 identified books on 374 image halves). Splits are by original photo and frozen: 77 development, 76 calibration, 76 test photos.
+- Acquisition: public download; the labels are converted by `src/tools/library_dataset.py` (6,344 identified books on 374 image halves). Splits are by original photo and frozen: 77 development, 76 calibration, 76 test photos.
 
 ## 5. Technical Approach
 - Architecture sketch: photo, then SAM 3 spine outlines, then perspective rectification of each spine, then a Qwen3-VL reader, then catalogue search and ranking, then a logistic confidence model with a conformal-risk-control threshold, then accept or ask the user.

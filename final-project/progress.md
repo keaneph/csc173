@@ -11,7 +11,7 @@
 | Confidence model and risk-controlled accept rule | ✅ Completed | Fitted on dev photos, thresholds set on calibration photos |
 | Baseline Evaluation | ✅ Completed | Hand-set rule vs CRC at 2%, 5%, 10% on 2,017 test books |
 | Reader ablations (2B model, 1024 px crops) | ✅ Completed | 2B: 70.6% (-2.9 points); 1024 px: 73.6% (no real change) |
-| Figures from saved runs (`tools/report.py`) | ✅ Completed | Table numbers and ECE 0.021 in `results/`; risk-coverage and failure figures in `images/` |
+| Figures from saved runs (`src/tools/report.py`) | ✅ Completed | Table numbers and ECE 0.021 in `results/`; risk-coverage and failure figures in `images/` |
 | Demo video and final README | ✅ Completed | Video linked in `presentation-link.md` and the README |
 
 No model is trained from scratch or fine-tuned. SAM 3 and Qwen3-VL are used pretrained, so there are no training curves; the learned parts are the confidence model and the accept threshold.
@@ -39,7 +39,7 @@ Accept rules on the test books, from the same reads:
 - All three risk budgets (2%, 5%, 10%) held, including on unseen library sections.
 - Speed on a Colab T4: about 14.7 s for an image half with about 17 spines.
 - Reader ablations: the 2B reader loses 2.9 points (CI 1.3 to 4.7) and reads about a quarter faster; 1024 px crops change nothing (73.6% against 73.5%) and take 21.8 s of reading per image half.
-- Calibration on test: ECE 0.021, area under the risk-coverage curve 0.0129. Figures were made by `tools/report.py`.
+- Calibration on test: ECE 0.021, area under the risk-coverage curve 0.0129. Figures were made by `src/tools/report.py`.
 
 ![Scan demo](demo/scan.gif)
 
@@ -55,7 +55,7 @@ Accept rules on the test books, from the same reads:
 
 ## 4. Next Steps (Before Final Submission)
 - [x] Run the reader ablations A7 (2B model) and A8 (1024 px crops) on Colab
-- [x] Generate the figures with `tools/report.py`
+- [x] Generate the figures with `src/tools/report.py`
 - [x] Record the demo video and put the link in `presentation-link.md`
 - [x] Re-run the last Colab cell with the fixed `report.py` and add `risk_coverage.png` and `failures.png`
 - [x] Re-run the last Colab cell once more with the redrawn figure code (no overlapping labels) and replace `images/risk_coverage.png` and `images/failures.png`
@@ -64,7 +64,7 @@ Accept rules on the test books, from the same reads:
 ## Work Log
 - **Nov 20 to 22:** built the pipeline, web app, evaluation tools and project document; ran the study on Colab.
 - **Dec 2:** scanner-style animation, speed-ups, automatic reading direction, cleaner interface.
-- **Dec 8:** full audit, ISBN fix, tests (103 passing), `tools/report.py`, reader ablation cells.
+- **Dec 8:** full audit, ISBN fix, tests (103 passing), `src/tools/report.py`, reader ablation cells.
 - **Dec 10 to 11:** course README, proposal and this report.
 - **Dec 12:** ran the reader ablations and the report on Colab; added the results to the paper, README and this report.
 - **Dec 13:** matched the adviser's final-project layout (`proposal.md`, `progress.md`, `results/`, `notebooks/`, `presentation-link.md`), added the AI-use and reproducibility sections.
