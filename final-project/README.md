@@ -49,6 +49,7 @@ Cataloguing a shelf by hand is slow, and apps that scan shelf photos give no acc
 
 ### Architecture
 ![App screenshot](images/app.png)
+![One book open](images/detail.png)
 - Segmentation: SAM 3, prompt "book spine", fp16 on the T4.
 - Rectification: perspective warp of each outline, reading direction chosen automatically.
 - Reader: Qwen3-VL-4B-Instruct, batch of 24 spines, log-probability confidence.
