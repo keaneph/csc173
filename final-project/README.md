@@ -102,6 +102,10 @@ The 2B reader is about a quarter faster (9.9 s against 13.1 s of reading per ima
 
 ![Risk and coverage on test](images/risk_coverage.png)
 
+A seeded sample of misread test spines: what the reader returned, and the true title.
+
+![Misread spines](images/failures.png)
+
 `src/tools/report.py` regenerates every table and figure here from the saved runs.
 
 ### Demo

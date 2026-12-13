@@ -58,7 +58,7 @@ Accept rules on the test books, from the same reads:
 - [x] Generate the figures with `tools/report.py`
 - [x] Record the demo video and put the link in `presentation-link.md`
 - [x] Re-run the last Colab cell with the fixed `report.py` and add `risk_coverage.png` and `failures.png`
-- [ ] Re-run the last Colab cell once more with the redrawn figure code (no overlapping labels) and replace `images/risk_coverage.png` and `images/failures.png`
+- [x] Re-run the last Colab cell once more with the redrawn figure code (no overlapping labels) and replace `images/risk_coverage.png` and `images/failures.png`
 - [x] Add the ablation results to the README
 
 ## Work Log
