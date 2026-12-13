@@ -133,7 +133,8 @@ Full usage notes (settings, commands, speed table) are in `docs/usage.md` in the
 1. Download the Library Dataset images and labels (see the README of the dataset's repository) and put the images on Google Drive under `shelf-study/`.
 2. Open `notebooks/shelf_scanner_colab.ipynb` on a free Colab T4 and run the cells in order. Finished runs are saved to Drive and skipped on re-run, so it survives disconnects.
 3. Cell 12 runs the test split once; cell 12d applies the calibrated accept rule and prints the paired comparisons; the last cell runs `python -m tools.report`, which writes `numbers.json` and the figures.
-4. The numbers from my own runs are saved in `results/`.
+4. To redraw only the figures, re-run cell 2 (it pulls the latest code from GitHub) and the last cell. This works from the saved runs on Drive, needs no GPU, and writes `risk_coverage.png`, `reliability.png` and `failures.png` to `runs/report/` on Drive. Copy them into `images/` to update the repository.
+5. The numbers from my own runs are saved in `results/`.
 
 No model is trained from scratch or fine-tuned. SAM 3 and Qwen3-VL are used as released (inference only). The only things I trained are the small logistic confidence model and the accept threshold.
 
