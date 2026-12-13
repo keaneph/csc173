@@ -66,7 +66,7 @@ Cataloguing a shelf by hand is slow, and apps that scan shelf photos give no acc
 
 ### Reading code (excerpt)
 ```python
-# app/reader.py: every spine is reported exactly once, with its confidence
+# src/app/reader.py: every spine is reported exactly once, with its confidence
 results = reader.read_batch(crops, on_result=emit, on_pass=progress)
 ```
 
@@ -99,7 +99,7 @@ The 2B reader is about a quarter faster (9.9 s against 13.1 s of reading per ima
 
 ![Calibration on test](images/reliability.png)
 
-`tools/report.py` regenerates every table and figure here from the saved runs.
+`src/tools/report.py` regenerates every table and figure here from the saved runs.
 
 ### Demo
 ![Scan demo](demo/scan.gif)
