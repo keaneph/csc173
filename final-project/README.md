@@ -100,6 +100,8 @@ The 2B reader is about a quarter faster (9.9 s against 13.1 s of reading per ima
 
 ![Calibration on test](images/reliability.png)
 
+![Risk and coverage on test](images/risk_coverage.png)
+
 `src/tools/report.py` regenerates every table and figure here from the saved runs.
 
 ### Demo

@@ -11,7 +11,7 @@
 | Confidence model and risk-controlled accept rule | ✅ Completed | Fitted on dev photos, thresholds set on calibration photos |
 | Baseline Evaluation | ✅ Completed | Hand-set rule vs CRC at 2%, 5%, 10% on 2,017 test books |
 | Reader ablations (2B model, 1024 px crops) | ✅ Completed | 2B: 70.6% (-2.9 points); 1024 px: 73.6% (no real change) |
-| Figures from saved runs (`tools/report.py`) | ✅ Completed | Table numbers and ECE 0.021 in `results/`; two figures being regenerated with fixed label layout |
+| Figures from saved runs (`tools/report.py`) | ✅ Completed | Table numbers and ECE 0.021 in `results/`; risk-coverage and failure figures in `images/` |
 | Demo video and final README | ✅ Completed | Video linked in `presentation-link.md` and the README |
 
 No model is trained from scratch or fine-tuned. SAM 3 and Qwen3-VL are used pretrained, so there are no training curves; the learned parts are the confidence model and the accept threshold.
@@ -57,7 +57,7 @@ Accept rules on the test books, from the same reads:
 - [x] Run the reader ablations A7 (2B model) and A8 (1024 px crops) on Colab
 - [x] Generate the figures with `tools/report.py`
 - [x] Record the demo video and put the link in `presentation-link.md`
-- [ ] Re-run the last Colab cell with the fixed `report.py` and add `risk_coverage.png` and `failures.png`
+- [x] Re-run the last Colab cell with the fixed `report.py` and add `risk_coverage.png` and `failures.png`
 - [x] Add the ablation results to the README
 
 ## Work Log
