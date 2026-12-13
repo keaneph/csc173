@@ -121,10 +121,10 @@ A pipeline of open models identifies 73.5% of labelled books with no user action
 
 ## Installation
 1. Clone the repo: `git clone https://github.com/keaneph/CSC173-DeepCV-Ledesma.git`
-2. Install the CPU parts: `pip install -r requirements.txt`. The GPU models need `requirements-sam3.txt` and access to SAM 3 on Hugging Face (accept Meta's SAM License).
+2. Install the CPU parts: `pip install -r requirements.txt`. The GPU models need `requirements/sam3.txt` and access to SAM 3 on Hugging Face (accept Meta's SAM License).
 3. Start the app: `./run.sh`, or use the Colab notebook in `notebooks/` to run it on a free T4 GPU with a public link.
 
-Full usage notes (settings, commands, speed table) are in `USAGE.md` in the code repository.
+Full usage notes (settings, commands, speed table) are in `docs/usage.md` in the code repository.
 
 ## Reproducing the Results
 1. Download the Library Dataset images and labels (see the README of the dataset's repository) and put the images on Google Drive under `shelf-study/`.
