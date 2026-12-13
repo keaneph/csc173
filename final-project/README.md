@@ -1,6 +1,6 @@
 # Shelf Scanner: Identifying Every Book in a Shelf Photo
 **CSC173 Intelligent Systems Final Project** \
-*Mindanao State University - Iligan Institute of Technology* \
+*Mindanao State University - Iligan Institute of Technology*  
 **Student:** Keane Pharelle Ledesma, 2023-0079 \ 
 **Semester:** AY 2026-2027 Sem 1 \
 [![Python](https://img.shields.io/badge/Python-3.10+-blue)](https://python.org) [![PyTorch](https://img.shields.io/badge/PyTorch-2.x-orange)](https://pytorch.org)
