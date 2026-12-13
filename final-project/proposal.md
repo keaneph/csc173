@@ -25,7 +25,12 @@ Cataloguing a bookshelf by hand is slow, and existing apps that read a shelf pho
 - Framework: PyTorch and Hugging Face Transformers, FastAPI for the app.
 - Hardware: Google Colab, free T4 GPU.
 
-## 6. Expected Challenges & Mitigations
+## 6. Baseline, Metrics and Feasibility
+- Baselines: a classical edge-based spine splitter, PP-OCR (RapidOCR) as the reader, and asking the same vision-language model to list the whole shelf at once.
+- Metrics: zero-tap correct (books named correctly with no user action), wrong-confident rate, set-level F1 for whole shelves, and each stage's loss using oracle substitution.
+- Feasibility: all models are pretrained and run on a free Colab T4; the dataset is public.
+
+## 7. Expected Challenges & Mitigations
 - Challenge: reading is expected to be the weakest stage (stylised, rotated text).
 - Solution: automatic reading-direction detection, batched reading in fp16, and a calibrated reader confidence so doubtful books go to the user instead of being added wrongly.
 - Challenge: labels exist only where the dataset authors' pipeline found text, so real but unlabelled books look like false positives.
