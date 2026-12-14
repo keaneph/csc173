@@ -1,0 +1,352 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage[T1]{fontenc}
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\pp}{\,pp}   % percentage points
+
+\begin{document}
+
+\title{Where Do Shelf Scanners Lose Books? Stage Attribution and Shelf-Level Risk Control for Single-Photo Book Identification}
+
+\author{\IEEEauthorblockN{Keane Pharelle Ledesma}
+\IEEEauthorblockA{\textit{Department of Computer Science} \\
+\textit{MSU--Iligan Institute of Technology}\\
+Iligan City, Philippines}}
+
+\maketitle
+
+\begin{abstract}
+Identifying every book in a photo of a bookshelf requires segmenting thin, touching, often tilted spines, reading short and stylised text, and retrieving the right work from a large catalogue. Existing apps publish no accuracy figures and no bound on wrong additions, and the closest academic system reports end-to-end accuracy without explaining where it is lost. We build a modular, fully open pipeline (SAM~3 segmentation, perspective rectification, a Qwen3-VL-4B reader, and catalogue matching) and ask two questions: where is accuracy lost, and can the remaining uncertainty be turned into abstentions with a controlled rate of wrong confident answers? On held-out photos of the public Library Dataset (2,017 labelled books), oracle substitution shows that reading costs 24.7 points of zero-tap accuracy, against 1.1 for segmentation and 0.7 for matching. A logistic confidence model with a threshold chosen by shelf-level conformal risk control raises the share of books named correctly with no user action from 59.8\% to 73.5\% (+13.6\pp, 95\% CI 11.9--15.4) at a 5\% wrong-answer budget, and the budget held at 2\%, 5\% and 10\%, including on library sections never seen during calibration. A spine-level Learn-then-Test bound, which ignores the clustering of errors within a photo, broke at 10\% in distribution and at 5\% and 10\% under the section shift. Asking the same vision-language model to list the whole shelf at once reaches a set-level F1 of only 0.45 against 0.71, with a quarter of its confident answers wrong.
+\end{abstract}
+
+\begin{IEEEkeywords}
+book spine recognition, instance segmentation, vision-language models, selective prediction, conformal risk control, error attribution
+\end{IEEEkeywords}
+
+%======================================================================
+\section{Introduction}
+
+Cataloguing a home or library shelf by hand is slow, and many mobile apps now promise to do it from a single photo. Their store pages describe ``AI recognition'', but none that we found reports an accuracy figure, a per-book confidence, or any limit on how many wrong books are silently added to the user's list. Evidence from general-purpose models is not reassuring: asking a vision-language model (VLM) to ``list the books'' in a shelf photo, which is how many such apps appear to work, is known to be unreliable.
+
+The task is a hard computer vision problem. Spines are thin, rotated, tightly packed and nearly identical in shape; they are glossy, partly hidden or printed in decorative fonts; and often only part of the title is visible. A system must perform instance segmentation of touching objects, geometric rectification of tilted quadrilaterals, text recognition on rotated low-resolution crops, and fine-grained retrieval against a catalogue. Each stage can fail on its own and errors compound, so a single end-to-end number says little about what to improve.
+
+The closest prior system, by Llabr\'es \emph{et al.}~\cite{llabres2024}, combines SAM masks~\cite{kirillov2023sam}, a commercial OCR, and CLIP-based matching on a public dataset of 285 library photos. It reports 0.573--0.641 end-to-end accuracy against the library's 15,229-book list, but 0.918 when matching correctly segmented spines, and leaves the gap between the two unexplained. It does not analyse confidence or abstention.
+
+This paper treats shelf scanning as a measurement problem. Our research question is: \emph{in a modular pipeline that identifies books from one shelf photo (segment, rectify, read, match), where is end-to-end accuracy lost, and can grounding each read in a fixed catalogue convert the remaining uncertainty into abstentions with a controlled rate of wrong confident identifications?} None of the models we use is new; the contributions are in how they are combined and checked:
+\begin{enumerate}
+\item \textbf{Stage attribution.} Oracle substitution on text and outlines charges each stage its share of lost accuracy, with shelf-level bootstrap intervals (Section~\ref{sec:attr}).
+\item \textbf{Shelf-level risk control.} A calibrated accept rule whose threshold is set by conformal risk control~\cite{angelopoulos2024crc} with \emph{photos} as the exchangeable unit, so that the expected wrong-confident rate on a new shelf is bounded. We show that a spine-level bound that treats spines as independent is anti-conservative on real shelves (Section~\ref{sec:risk}).
+\item \textbf{Honest scoring on an under-labelled benchmark.} We find that the Library Dataset labels only objects its authors' pipeline detected, score on labelled books, audit the extra acceptances by hand, and test books missing from the catalogue with a hold-out (Section~\ref{sec:data}).
+\item \textbf{A free, reproducible system} built on open models, a frozen catalogue and a free Colab T4 GPU, with a web interface that exposes the calibrated threshold as a user-facing ``Strictness'' setting.
+\end{enumerate}
+
+%======================================================================
+\section{Related Work}
+
+\textbf{Book spine recognition.} Early systems detected spine boundaries with edge and line operators and matched them with local image features; Tsai \emph{et al.}~\cite{tsai2011} combined text and image features for mobile recognition. Smart Library~\cite{yang2017smart} treated spines as scene text and retrieved books by text search. Recent detectors target oriented spine boxes, e.g., an improved Oriented R-CNN~\cite{ma2024spine}, but require training and stop at detection. Llabr\'es \emph{et al.}~\cite{llabres2024} is the closest work and provides the benchmark we use.
+
+\textbf{Foundation models.} SAM~3~\cite{carion2025sam3} extends Segment Anything~\cite{kirillov2023sam} to promptable concept segmentation, returning masks for all instances of a short noun phrase such as ``book spine''. Qwen3-VL~\cite{bai2025qwen3vl} is an open VLM family; we use its 4B instruction model as a per-spine reader. PP-OCR~\cite{du2020ppocr} serves as a classical OCR baseline.
+
+\textbf{Selective prediction and risk control.} Selective classification abstains when confidence is low to trade coverage for risk~\cite{elyaniv2010,geifman2017}, and calibrated variants seek reliable confidences among accepted examples~\cite{fisch2022}. Learn then Test (LTT)~\cite{angelopoulos2025ltt} and conformal risk control (CRC)~\cite{angelopoulos2024crc} give distribution-free, finite-sample guarantees on risk for a calibrated threshold. To our knowledge these tools have not been applied to shelf-level book identification, where errors cluster within a photo.
+
+%======================================================================
+\section{System}
+\label{sec:system}
+
+Fig.~\ref{fig:pipeline} shows the pipeline. It was frozen before the test run; alternatives appear only as ablations.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  node distance=3.0mm,
+  box/.style={draw, rounded corners=2pt, minimum height=8mm, text width=11.6mm, align=center, font=\scriptsize, fill=gray!6},
+  arr/.style={-{Latex[length=1.6mm]}, semithick}]
+\node[box] (seg) {Segment\\SAM 3};
+\node[box, right=of seg] (rect) {Rectify\\warp};
+\node[box, right=of rect] (read) {Read\\Qwen3-VL};
+\node[box, right=of read] (match) {Retrieve\\+ rerank};
+\node[box, right=of match, fill=green!8] (dec) {Decide\\CRC rule};
+\draw[arr] (seg) -- (rect);
+\draw[arr] (rect) -- (read);
+\draw[arr] (read) -- (match);
+\draw[arr] (match) -- (dec);
+\node[font=\tiny, below=0.6mm of seg] {polygons};
+\node[font=\tiny, below=0.6mm of rect] {upright crop};
+\node[font=\tiny, below=0.6mm of read] {text, $r$};
+\node[font=\tiny, below=0.6mm of match] {top-50, $s$, $m$};
+\node[font=\tiny, below=0.6mm of dec] {accept / check};
+\end{tikzpicture}
+\caption{Pipeline. The reader returns text and a confidence $r$; matching returns candidates with top score $s$ and margin $m$; the decision stage accepts a book only if a calibrated confidence clears a threshold set by shelf-level conformal risk control.}
+\label{fig:pipeline}
+\end{figure}
+
+\textbf{Segmentation and ordering.} SAM~3~\cite{carion2025sam3} is prompted with the noun phrase ``book spine''. Masks pass non-maximum suppression and are simplified to polygons, grouped into shelf rows and ordered left to right. The longest image side is capped at 3,200\,px.
+
+\textbf{Rectification.} Each polygon's minimum-area rectangle is warped by a perspective transform to an upright crop, so tilted spines reach the reader as straight text lines.
+
+\textbf{Reading.} Qwen3-VL-4B-Instruct~\cite{bai2025qwen3vl} receives each crop (longest side 640\,px, batches of 8) and returns the title and author as JSON. Vertical spines are rotated clockwise first; this order was chosen on 10 development photos, where it scored 13 points above counter-clockwise first at equal speed, while trying both orders added 3 points for 68\% more reading time. The reader's confidence $r$ is derived from the mean log-probability of the generated tokens.
+
+\textbf{Retrieval and reranking.} A frozen catalogue is indexed with SQLite FTS5; BM25 returns the top 50 candidates, which are rescored by an alignment-based fuzzy F-measure (0--100) between the read text and each candidate's ``title + author'' string. A book is correct when the predicted work identifier matches the label, so editions of one work count as the same book. A frozen index makes every run see the same answer key and removes network latency and rate limits; the interactive app can additionally query the live Open Library API for newer books.
+
+\textbf{Decision.} The baseline is a hand-set rule: accept if $s\ge78$ and $m\ge6$. Our rule fits a logistic model $\hat p=\sigma(w^\top[s/100,\,m/100,\,r]+b)$ on development data and accepts when $\hat p\ge\lambda$, with $\lambda$ chosen as in Section~\ref{sec:risk}. Rejected books are shown with their top three candidates for one-tap confirmation.
+
+%======================================================================
+\section{Shelf-Level Risk Control}
+\label{sec:risk}
+
+For a photo $i$ with $n_i$ labelled books, let $L_i(\lambda)$ be its wrong-confident rate: the share of its books that are accepted at threshold $\lambda$ and wrong. $L_i\in[0,1]$ and is non-increasing in $\lambda$. Given $n$ calibration photos, CRC~\cite{angelopoulos2024crc} picks
+\begin{equation}
+\hat\lambda=\inf\Big\{\lambda:\ \tfrac{1}{n+1}\Big(\textstyle\sum_{i=1}^{n}L_i(\lambda)+1\Big)\le\alpha\Big\},
+\end{equation}
+which guarantees $\mathbb{E}[L_{n+1}(\hat\lambda)]\le\alpha$ for a new photo exchangeable with the calibration photos. Photos, not spines, are the exchangeable unit, because spines on one photo share lighting, camera angle and library section and fail together. The correction term $1/(n+1)$ also sets a floor: with 76 calibration photos, a 1\% budget cannot be certified.
+
+As a secondary method we use LTT~\cite{angelopoulos2025ltt} with a Clopper--Pearson bound~\cite{clopper1934} on selective risk (wrong/accepted), treating spines as independent and testing a fixed threshold grid in order. Testing from the strictest threshold stops immediately, because one accepted spine cannot certify a 5\% risk, so the grid starts at the strictest point that accepts at least 50 development decisions; choosing the start on development data leaves the calibration data untouched.
+
+%======================================================================
+\section{Data and Protocol}
+\label{sec:data}
+
+\textbf{Benchmark.} We use the Library Dataset~\cite{llabres2024}: 285 high-resolution photos from a public library in Spain, mostly Catalan and Spanish books from 14 sections, and the library's 15,229-book list as the closed-set catalogue. Its label file has one row per object the authors' SAM run found, with title, author, call number, section, flags and the commercial OCR text read inside that object. The masks are not released, so we locate each labelled book through the dataset's OCR line polygons: a line whose text occurs in exactly one book's OCR string on that image belongs to that book, and a predicted outline finds a book when it covers at least half of that book's lines. The pickled annotation arrays are loaded with an unpickler that accepts only numpy array types.
+
+The converter located 6,344 identified books on 374 image halves from 229 photos; 134 books could not be located and are excluded (about 2\%), and 655 untitled objects become ignore regions, scored neither as hits nor as errors. Splits are by original photo, so both halves of a photo stay together: 77 development, 76 calibration and 76 test photos, frozen and hashed. Three test photos were retired before scoring because a smoke test had used them, leaving 121 image halves from 73 photos with 2,017 labelled books.
+
+\textbf{Under-labelling.} Labels exist only where the authors' pipeline found text, so a correct reading of a real but unlabelled book would count as an invented book. We therefore score on labelled books and audit acceptances on unlabelled outlines by hand (Section~\ref{sec:audit}).
+
+\textbf{Metrics.} The primary metric is \emph{zero-tap correct}: the share of labelled books that are accepted and correct. It is always reported with the \emph{wrong-confident rate}, the share accepted and wrong, and its mean per photo, which is the quantity CRC bounds. Top-1 accuracy counts the top candidate whether or not it is accepted. Where a method produces no outlines, we use set-level precision, recall and F1 per photo, macro-averaged.
+
+\textbf{Statistics.} Intervals are 95\% cluster bootstraps that resample photos; comparisons are paired on identical photos. The confidence model is fitted on development photos, thresholds are set on calibration photos, and the test split was run once.
+
+%======================================================================
+\section{Experiments and Results}
+\label{sec:exp}
+
+All GPU runs use one free Colab T4. Segmentation and reading run in separate phases with a segmentation cache, so the two models never share GPU memory.
+
+\subsection{Accept rule (H3)}
+
+Table~\ref{tab:rules} compares the rules on the same test reads. At $\alpha=5\%$ the calibrated rule accepts 77.4\% of books and names 73.5\% correctly with no taps, 13.6\pp\ (95\% CI 11.9--15.4) above the hand-set rule, while the mean wrong-confident rate per photo, 3.42\%, stays inside the budget. At $\alpha=2\%$ it accepts about as many books as the hand-set rule with roughly a ninth of its wrong confident answers (0.15\% vs.\ 1.33\% per photo). All three CRC thresholds held. The area under the risk--coverage curve on test is 0.0129, and the expected calibration error of the confidence model on test is 0.021 (10 bins). The spine-level LTT bound held at 2\% and 5\% but realised 10.2\% at a 10\% target, the failure expected when errors cluster by photo.
+
+\begin{table}[t]
+\caption{Accept rules on the test photos (2,017 labelled books)}
+\label{tab:rules}
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Rule & Accepted & Zero-tap & Wrong-conf. & Per photo \\
+\midrule
+Hand-set ($s{\ge}78$, $m{\ge}6$) & 61.7\% & 59.8\% & 1.14\% & 1.33\% \\
+CRC, $\alpha=2\%$ & 58.5\% & 57.7\% & 0.20\% & 0.15\% \\
+CRC, $\alpha=5\%$ & 77.4\% & \textbf{73.5\%} & 3.07\% & 3.42\% \\
+CRC, $\alpha=10\%$ & 85.0\% & 77.0\% & 7.09\% & 8.38\% \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+{\footnotesize Hand-set 95\% CIs: zero-tap 55.9--63.9\%, wrong-confident 0.57--1.78\%.}
+\end{table}
+
+\subsection{Stage attribution (H1)}
+\label{sec:attr}
+
+Since the dataset has no released outlines, we use three rows that need no annotation of masks. Row T feeds the true title and author straight to the matcher; row R1 assigns the true text to each predicted outline that finds a book; row O0 is the full system. Losses are differences: matching $=1-\mathrm{T}$, segmentation $=\mathrm{T}-\mathrm{R1}$, reading $=\mathrm{R1}-\mathrm{O0}$.
+
+\begin{table}[t]
+\caption{Stage attribution under the CRC 5\% rule}
+\label{tab:attr}
+\centering
+\begin{tabular}{@{}lcl@{}}
+\toprule
+Row & Zero-tap & Loss charged (95\% CI) \\
+\midrule
+T: true text only & 99.3\% & Matching: 0.7 \\
+R1: true text on SAM 3 outlines & 98.2\% & Segmentation: 1.1 (0.6--1.7) \\
+O0: full system & 73.5\% & Reading: 24.7 (21.5--28.0) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:attr} supports H1 by a wide margin: reading costs about 22 times more than segmentation and about 35 times more than matching. SAM~3 finds 98.9\% of labelled spines, and with perfect text the matcher identifies nearly every book. Fig.~\ref{fig:bars} places this next to the ablations. Text-only rows on all 6,344 located books agree: with true titles the matcher's top-1 accuracy is 99.2\% against the full list, and when a seeded 10\% of books is removed from the catalogue it still reaches 87.6\% zero-tap correct with a 0.69\% wrong-confident rate.
+
+\textbf{Against the published reader.} Row C feeds the dataset's own commercial OCR text through our matcher and rule. The full system scores 10.9\pp\ higher (7.5--14.6). This comparison favours C in one respect (labels exist only where that OCR found text) and our reader in another (the calibrated rule was fitted to Qwen confidences, while C uses a fixed reader confidence).
+
+\subsection{Ablations and the whole-shelf baseline (H2, H5)}
+
+Each ablation changes one component and is compared on the same photos under the CRC 5\% rule (Table~\ref{tab:abl}). Replacing SAM~3 with a classical edge splitter loses 60.1 points; replacing the VLM reader with PP-OCR~\cite{du2020ppocr} via RapidOCR loses 39.1; skipping the perspective warp loses 4.8. H5 is supported. Two reader variants show that reader size matters more than input detail: the 2B model (A7) loses 2.9 points (1.3--4.7) but reads about a quarter faster (9.9 against 13.1\,s per image half), while 1024\,px crops (A8) change nothing measurable (73.6\% against 73.5\%, interval crossing zero) and take 21.8\,s.
+
+\begin{table}[t]
+\caption{Ablations on the test photos (CRC 5\% rule)}
+\label{tab:abl}
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llcc@{}}
+\toprule
+Row & Change from O0 & Zero-tap & O0 advantage (95\% CI) \\
+\midrule
+O0 & Full system & 73.5\% & -- \\
+A8 & 1024\,px crops (640 in O0) & 73.6\% & $-$0.1 ($-$0.8--1.3) \\
+A7 & Qwen3-VL-2B reader & 70.6\% & +2.9 (1.3--4.7) \\
+A3 & No warp (axis-aligned crop) & 68.7\% & +4.8 (3.0--6.7) \\
+A4 & PP-OCR reader & 34.4\% & +39.1 (35.6--42.9) \\
+A1 & Classical splitter & 13.4\% & +60.1 (56.0--64.1) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, width=0.80\columnwidth, height=6.2cm,
+  xmin=0, xmax=105, bar width=6pt,
+  xlabel={Zero-tap correct (\%)}, xlabel style={font=\scriptsize},
+  symbolic y coords={A1 classical splitter,A4 PP-OCR reader,A3 no warp,A7 2B reader,O0 full system,A8 1024 px crops,R1 true text,T true text only},
+  ytick=data, yticklabel style={font=\scriptsize}, xticklabel style={font=\scriptsize},
+  nodes near coords, nodes near coords style={font=\tiny},
+  enlarge y limits=0.12, axis x line*=bottom, axis y line*=left]
+\addplot[fill=gray!45, draw=gray!70] coordinates {
+ (13.4,A1 classical splitter) (34.4,A4 PP-OCR reader) (68.7,A3 no warp) (70.6,A7 2B reader)
+ (73.5,O0 full system) (73.6,A8 1024 px crops) (98.2,R1 true text) (99.3,T true text only)};
+\end{axis}
+\end{tikzpicture}
+\caption{Zero-tap correct under the CRC 5\% rule. Oracle rows (T, R1) show that almost all remaining loss lies between true text and the system's reading; ablations show that segmentation and the reader are the two decisive design choices.}
+\label{fig:bars}
+\end{figure}
+
+For the whole-shelf baseline (A6), Qwen3-VL-4B receives the full photo and lists every book; each listed title goes through the same catalogue and the hand-set rule. It reaches a set-level F1 of 0.45 (0.40--0.49) against 0.71 for the per-spine system, finds 36\% of labelled books, and 25.6\% of the books it names confidently are wrong, against 1.9\%. Some of those may be real but unlabelled books, but not a gap of this size. The calibrated rule cannot be applied to A6, because it was fitted to per-spine reader confidences that the whole-shelf pass does not produce. H2's first part (catalogue matching vs.\ raw read text, A5) was not run.
+
+\subsection{Audit of unlabelled acceptances}
+\label{sec:audit}
+
+A person checked a seeded random sample of 80 books named on outlines that carry no label. Of the 69 that could be judged, 68 were real books read correctly that the dataset does not label, and one was an error: 1.4\% (Wilson~\cite{wilson1927} 95\% CI 0.3--7.8\%). Applying this rate to the 116 extra acceptances of the CRC 5\% rule gives an estimated 3.8\% wrong among everything the system names (upper 95\% bound 4.3\%), inside the budget. The 36 acceptances made only by the calibrated rule were not in the sample, so this assumes they err at the same rate. The audit also shows that SAM~3 finds real books the dataset's own detection pipeline missed.
+
+\subsection{Shift to unseen library sections (H4)}
+
+We regroup the same reads by library section, fit the confidence model on development sections, set thresholds on calibration sections, and test on 79 photos from sections never seen in either (Table~\ref{tab:shift}, Fig.~\ref{fig:risk}). We predicted the guarantee would fail. It did not for CRC: every budget held, 5\% only narrowly (4.90\%). LTT broke at 5\% and 10\%, repeating the in-distribution pattern. Different sections of one library are a mild shift (same camera, session and catalogue); a different library, language mix or phone may still break the guarantee. The rotation order was chosen on development photos that may fall in these sections; it is a single setting and does not touch calibration.
+
+\begin{table}[t]
+\caption{Shift test: 79 photos from unseen library sections}
+\label{tab:shift}
+\centering
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Rule & Accepted & Wrong-conf. per photo & Held \\
+\midrule
+Hand-set & 57.9\% & 1.12\% & -- \\
+CRC, $\alpha=2\%$ & 55.5\% & 0.18\% & yes \\
+CRC, $\alpha=5\%$ & 79.0\% & 4.90\% & yes \\
+CRC, $\alpha=10\%$ & 85.0\% & 8.92\% & yes \\
+LTT, $\alpha=5\%$ & 78.5\% & 5.64\%$^\dagger$ & no \\
+LTT, $\alpha=10\%$ & 87.0\% & 11.16\%$^\dagger$ & no \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+{\footnotesize $^\dagger$Selective risk (wrong/accepted), the quantity LTT bounds.}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.94\columnwidth, height=5.4cm,
+  xmin=50, xmax=90, ymin=0, ymax=11.2,
+  xlabel={Books accepted (\%)}, ylabel={Wrong-confident per photo (\%)},
+  label style={font=\scriptsize}, tick label style={font=\scriptsize},
+  legend style={font=\tiny, at={(axis cs:50.8,9.4)}, anchor=north west, draw=none, fill=white, fill opacity=0.9, text opacity=1},
+  legend cell align=left]
+\addplot[only marks, mark=*, mark size=1.8pt, black] coordinates {(58.5,0.15) (77.4,3.42) (85.0,8.38)};
+\addlegendentry{CRC, in-distribution test}
+\addplot[only marks, mark=o, mark size=2.2pt, black] coordinates {(55.5,0.18) (79.0,4.90) (85.0,8.92)};
+\addlegendentry{CRC, unseen sections}
+\addplot[only marks, mark=square*, mark size=1.8pt, gray] coordinates {(61.7,1.33) (57.9,1.12)};
+\addlegendentry{Hand-set rule}
+\draw[densely dashed, gray] (axis cs:50,2) -- (axis cs:90,2);
+\draw[densely dashed, gray] (axis cs:50,5) -- (axis cs:90,5);
+\draw[densely dashed, gray] (axis cs:50,10) -- (axis cs:90,10);
+\node[font=\tiny, gray, anchor=south east] at (axis cs:90,2) {$\alpha{=}2\%$};
+\node[font=\tiny, gray, anchor=south east] at (axis cs:90,5) {$\alpha{=}5\%$};
+\node[font=\tiny, gray, anchor=south east] at (axis cs:90,10) {$\alpha{=}10\%$};
+\end{axis}
+\end{tikzpicture}
+\caption{Coverage against the mean wrong-confident rate per photo. Each CRC point lies below its budget line (dashed), in distribution and on unseen sections; moving from the hand-set rule to CRC at 5\% buys about 16--21 points of coverage within the budget.}
+\label{fig:risk}
+\end{figure}
+
+\subsection{Speed}
+
+A test image half (about 17 spines) takes 14.7\,s end to end on the T4. Measured per phase, outlining averages 7.0\,s, reading 13.1\,s and matching 0.2\,s; the phase times are not additive because outlining runs as a separate cached pass.
+
+%======================================================================
+\section{Application}
+
+The system runs as a web app (FastAPI with server-sent events and a plain JavaScript SVG overlay; Fig.~\ref{fig:app}). Outlines appear as soon as segmentation finishes. Spines are read together in one batch, and each book is reported the moment its own answer ends, so the overlay shows which spines are still being read and when each one finished. Accepted spines are outlined in solid mint, books to check in dashed blue. A details panel shows the spine cut from the photo and turned upright, the read text, a confidence bar, the top alternatives (one key confirms a best guess), a catalogue search, and a per-book record of reader, timings and catalogue queries. A ``This scan'' summary reports elapsed time, books per minute, per-stage timings and the models in use. The Strictness control switches between the calibrated 2\%, 5\% and 10\% thresholds without rescanning, so the guarantee of Section~\ref{sec:risk} is a setting the user can see and choose.
+
+The app adds two settings that are not part of the evaluated system. First, speed: duplicate suppression compares two masks only inside their bounding boxes, which gives identical outlines; SAM~3 runs under float16 autocast; and all spines of a shelf are read in one batch. On three Library Dataset image halves, with every spine read both ways, these cut a scan from 20.3\,s to 10.6\,s per image half (outlining 5.5$\times$, reading 1.7$\times$ faster), with 75 of 76 outlines matched (mean IoU 0.99) and 75 of 76 readings identical. Second, reading direction: English spines read top to bottom and Catalan or Spanish spines bottom to top, so a fixed rotation suits one language only. The app reads six spines spread along each shelf both ways, keeps the direction that yields more titles for the rest of the shelf, and retries the other direction only for spines left without a title. Neither setting was used for the results in Section~\ref{sec:exp}, and the automatic direction has not yet been evaluated.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{detail.png}
+\caption{The web app on a photo of a real shelf. Selecting a spine opens a panel with the text read from it, the other catalogue matches and how the book was found.}
+\label{fig:app}
+\end{figure}
+
+%======================================================================
+\section{Limitations}
+
+The benchmark comes from one library, one camera session and mostly Catalan and Spanish books, and its catalogue is a closed list; results on English home shelves and against a full Open Library dump remain to be measured. Books are located through OCR lines, so the 2\% of spines whose text the commercial OCR missed entirely cannot be scored. The CRC guarantee is marginal over photos and assumes exchangeability; Table~\ref{tab:shift} probes only a mild shift. Oracle losses depend on substitution order, so we claim a ranking of stages rather than exact shares. Not run: the raw-text ablation (A5), an outline benchmark on public segmentation sets, the open-set variant of the GPU test run, and a comparison with commercial apps. A VLM reader may complete popular titles from partial text; we did not stratify by popularity. After the runs, a bug was found in how the label converter read ISBNs from the catalogue; it changed the work key of 3 of 6,510 catalogue records and touches at most one test book. Rerunning the text-only rows with corrected labels moved only the held-out wrong-confident rate (0.66\% to the 0.69\% reported above); the GPU rows were not rerun.
+
+%======================================================================
+\section{Conclusion}
+
+On a public library benchmark, a modular pipeline of open models identifies 73.5\% of labelled books with no user action at a 5\% wrong-answer budget, and the budget holds on held-out photos and on unseen library sections. Once spines are outlined by SAM~3 and grounded in a catalogue, almost all remaining loss is in reading: 24.7 of the 26.5 lost points. Better spine reading, not better segmentation or matching, is where future accuracy will come from. Bounds that treat spines as independent were anti-conservative on real shelves; treating photos as the unit of exchangeability was what made the guarantee hold.
+
+\section*{Acknowledgment}
+We thank the authors of the Library Dataset for releasing their images, labels and catalogue.
+
+%======================================================================
+\begin{thebibliography}{00}
+
+\bibitem{llabres2024} A.~Llabr\'es, A.~U.~Dey, D.~Karatzas, and E.~Valveny, ``Image-text matching for large-scale book collections,'' in \emph{Document Analysis Systems (DAS)}, ser. Lecture Notes in Computer Science, vol.~14994. Springer, 2024, pp.~89--102.
+
+\bibitem{kirillov2023sam} A.~Kirillov \emph{et al.}, ``Segment anything,'' in \emph{Proc. IEEE/CVF Int. Conf. Computer Vision (ICCV)}, 2023, pp.~4015--4026.
+
+\bibitem{carion2025sam3} N.~Carion \emph{et al.}, ``SAM 3: Segment anything with concepts,'' in \emph{Proc. Int. Conf. Learning Representations (ICLR)}, 2026; arXiv:2511.16719.
+
+\bibitem{bai2025qwen3vl} S.~Bai \emph{et al.}, ``Qwen3-VL technical report,'' arXiv:2511.21631, 2025.
+
+\bibitem{du2020ppocr} Y.~Du \emph{et al.}, ``PP-OCR: A practical ultra lightweight OCR system,'' arXiv:2009.09941, 2020.
+
+\bibitem{tsai2011} S.~S.~Tsai, D.~M.~Chen, H.~Chen, C.-H.~Hsu, K.-H.~Kim, J.~P.~Singh, and B.~Girod, ``Combining image and text features: A hybrid approach to mobile book spine recognition,'' in \emph{Proc. 19th ACM Int. Conf. Multimedia}, 2011, pp.~1029--1032.
+
+\bibitem{yang2017smart} X.~Yang, D.~He, W.~Huang, A.~Ororbia, Z.~Zhou, D.~Kifer, and C.~L.~Giles, ``Smart Library: Identifying books on library shelves using supervised deep learning for scene text reading,'' in \emph{Proc. ACM/IEEE Joint Conf. Digital Libraries (JCDL)}, 2017, pp.~1--4.
+
+\bibitem{ma2024spine} H.~Ma, C.~Wang, A.~Li, A.~Xu, and D.~Han, ``An accurate book spine detection network based on improved Oriented R-CNN,'' \emph{Sensors}, vol.~24, no.~24, p.~7996, 2024.
+
+\bibitem{elyaniv2010} R.~El-Yaniv and Y.~Wiener, ``On the foundations of noise-free selective classification,'' \emph{J. Mach. Learn. Res.}, vol.~11, pp.~1605--1641, 2010.
+
+\bibitem{geifman2017} Y.~Geifman and R.~El-Yaniv, ``Selective classification for deep neural networks,'' in \emph{Advances in Neural Information Processing Systems (NeurIPS)}, 2017, pp.~4878--4887.
+
+\bibitem{fisch2022} A.~Fisch, T.~Jaakkola, and R.~Barzilay, ``Calibrated selective classification,'' \emph{Trans. Mach. Learn. Res.}, 2022.
+
+\bibitem{angelopoulos2025ltt} A.~N.~Angelopoulos, S.~Bates, E.~J.~Cand\`es, M.~I.~Jordan, and L.~Lei, ``Learn then test: Calibrating predictive algorithms to achieve risk control,'' \emph{Ann. Appl. Stat.}, vol.~19, pp.~1641--1662, 2025.
+
+\bibitem{angelopoulos2024crc} A.~N.~Angelopoulos, S.~Bates, A.~Fisch, L.~Lei, and T.~Schuster, ``Conformal risk control,'' in \emph{Proc. Int. Conf. Learning Representations (ICLR)}, 2024.
+
+\bibitem{clopper1934} C.~J.~Clopper and E.~S.~Pearson, ``The use of confidence or fiducial limits illustrated in the case of the binomial,'' \emph{Biometrika}, vol.~26, no.~4, pp.~404--413, 1934.
+
+\bibitem{wilson1927} E.~B.~Wilson, ``Probable inference, the law of succession, and statistical inference,'' \emph{J. Amer. Statist. Assoc.}, vol.~22, no.~158, pp.~209--212, 1927.
+
+\end{thebibliography}
+
+\end{document}

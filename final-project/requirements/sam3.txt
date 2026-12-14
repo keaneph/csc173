@@ -1,0 +1,10 @@
+# OPTIONAL: the SAM 3 segmentation backend (SHELF_SEGMENTER=sam3).
+# Needs: Python 3.12+, PyTorch 2.7+, and a CUDA GPU with CUDA 12.6+.
+# Install PyTorch first, following https://pytorch.org for your CUDA version, then:
+#
+#   pip install -r requirements/sam3.txt
+#
+# The checkpoints are gated: request access on the SAM 3 Hugging Face repo, then run
+#   hf auth login
+# before the first run. See README.md, section "GPU setup (SAM 3)".
+sam3==0.1.4

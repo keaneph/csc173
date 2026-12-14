@@ -1,7 +1,7 @@
 # CSC173 Deep Computer Vision Project Progress Report
 **Student:** Keane Pharelle Ledesma, 2023-0079
 **Date:** December 13, 2026
-**Repository:** [https://github.com/keaneph/csc173](https://github.com/keaneph/csc173) (course files); code in [https://github.com/keaneph/CSC173-DeepCV-Ledesma](https://github.com/keaneph/CSC173-DeepCV-Ledesma)
+**Repository:** [https://github.com/keaneph/csc173](https://github.com/keaneph/csc173) (course files and code, in `final-project/`)
 
 ## 📊 Current Status
 | Milestone | Status | Notes |

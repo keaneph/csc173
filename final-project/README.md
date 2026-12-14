@@ -131,8 +131,8 @@ Needs Python 3.12 or newer.
 
 1. Clone the repo and install the base requirements:
    ```bash
-   git clone https://github.com/keaneph/CSC173-DeepCV-Ledesma.git
-   cd CSC173-DeepCV-Ledesma
+   git clone https://github.com/keaneph/csc173.git
+   cd csc173/final-project
    pip install -r requirements.txt
    ```
 2. Start the app in demo mode (offline, with a built-in demo shelf), then open http://127.0.0.1:8000 and press **Try the demo**:
@@ -140,7 +140,7 @@ Needs Python 3.12 or newer.
    - Windows PowerShell: `$env:SHELF_CATALOG="fake"; $env:PYTHONPATH="src"; uvicorn app.main:app_factory --factory --port 8000`
 3. The base install uses a classical outline baseline and the RapidOCR reader, on CPU. The results in this report come from SAM 3 and Qwen3-VL-4B on a GPU. To use them, install PyTorch for your CUDA version, then `pip install -U transformers accelerate` and `pip install -r requirements/sam3.txt`, get access to SAM 3 on Hugging Face (accept Meta's SAM License), and start the app with `SHELF_SEGMENTER=sam3 SHELF_READER=qwen ./run.sh`. Or use the Colab notebook in `notebooks/`, which does all of this on a free T4 and gives a public link.
 
-Full usage notes (settings, commands, speed table) are in `docs/usage.md` in the code repository.
+Full usage notes (settings, commands, speed table) are in `docs/usage.md`.
 
 ## Reproducing the Results
 1. Download the Library Dataset images and labels (see the README of the dataset's repository) and put the images on Google Drive under `shelf-study/`.
@@ -152,14 +152,9 @@ Full usage notes (settings, commands, speed table) are in `docs/usage.md` in the
 No model is trained from scratch or fine-tuned. SAM 3 and Qwen3-VL are used as released (inference only). The only things I trained are the small logistic confidence model and the accept threshold.
 
 ## AI Use and Attribution
-I used Claude (Anthropic) as a coding and writing assistant. All numbers in this report come from my saved Colab runs (`results/`), not from the assistant.
+I used Claude (Anthropic) as a coding and writing assistant.
 
-Other things I used:
-- SAM 3 (Meta, SAM License) for outlining spines, and Qwen3-VL (Alibaba, Apache 2.0) for reading them, both without changes.
-- RapidOCR / PP-OCR as the reader for the "PP-OCR reader" ablation.
-- The Library Dataset [1] for photos, labels and the catalogue. The label conversion code is mine.
-- Open Library for catalogue lookups inside the app.
-- FastAPI, PyTorch, Hugging Face Transformers, OpenCV and other open-source libraries listed in `requirements.txt`.
+Models, data and libraries: SAM 3, Qwen3-VL, RapidOCR, the Library Dataset [1], Open Library and the packages in `requirements.txt`.
 
 ## References
 [1] A. Llabrés, A. U. Dey, D. Karatzas, E. Valveny, "Image-text matching for large-scale book collections," DAS, LNCS 14994, Springer, 2024.
@@ -170,4 +165,4 @@ Other things I used:
 [6] A. N. Angelopoulos, S. Bates, E. J. Candès, M. I. Jordan, L. Lei, "Learn then test," Ann. Appl. Stat., 19, 2025.
 
 ## GitHub Pages
-Code repository: [https://github.com/keaneph/CSC173-DeepCV-Ledesma](https://github.com/keaneph/CSC173-DeepCV-Ledesma)
+Code repository: [https://github.com/keaneph/csc173/tree/main/final-project](https://github.com/keaneph/csc173/tree/main/final-project)

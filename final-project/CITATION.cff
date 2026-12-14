@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Shelf Scanner: stage attribution and shelf-level risk control for single-photo book identification"
+authors:
+  - family-names: Ledesma
+    given-names: Keane Pharelle
+    affiliation: "MSU-Iligan Institute of Technology"
+date-released: 2026-12-02
+license: MIT
