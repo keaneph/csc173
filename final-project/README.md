@@ -67,13 +67,13 @@ Cataloguing a shelf by hand is slow, and apps that scan shelf photos give no acc
 
 ### Reading code (excerpt)
 ```python
-# src/app/reader.py: every spine is reported exactly once, with its confidence
+# code/src/app/reader.py: every spine is reported exactly once, with its confidence
 results = reader.read_batch(crops, on_result=emit, on_pass=progress)
 ```
 
 ## Experiments & Results
 ### Metrics
-Accept rules on the 2,017 labelled test books (from `paper/`):
+Accept rules on the 2,017 labelled test books (from `code/paper/`):
 
 | Rule | Accepted | Zero-tap correct | Wrong-confident | Per photo |
 |------|----------|------------------|-----------------|-----------|
@@ -106,7 +106,7 @@ A seeded sample of misread test spines: what the reader returned, and the true t
 
 ![Misread spines](images/failures.png)
 
-`src/tools/report.py` regenerates every table and figure here from the saved runs.
+`code/src/tools/report.py` regenerates every table and figure here from the saved runs.
 
 ### Demo
 ![Scan demo](demo/scan.gif)
@@ -134,13 +134,14 @@ Needs Python 3.12 or newer.
    git clone https://github.com/keaneph/csc173.git
    cd csc173/final-project
    pip install -r requirements.txt
+   cd code
    ```
 2. Start the app in demo mode (offline, with a built-in demo shelf), then open http://127.0.0.1:8000 and press **Try the demo**:
    - Linux or macOS: `./run.sh --demo`
    - Windows PowerShell: `$env:SHELF_CATALOG="fake"; $env:PYTHONPATH="src"; uvicorn app.main:app_factory --factory --port 8000`
 3. The base install uses a classical outline baseline and the RapidOCR reader, on CPU. The results in this report come from SAM 3 and Qwen3-VL-4B on a GPU. To use them, install PyTorch for your CUDA version, then `pip install -U transformers accelerate` and `pip install -r requirements/sam3.txt`, get access to SAM 3 on Hugging Face (accept Meta's SAM License), and start the app with `SHELF_SEGMENTER=sam3 SHELF_READER=qwen ./run.sh`. Or use the Colab notebook in `notebooks/`, which does all of this on a free T4 and gives a public link.
 
-Full usage notes (settings, commands, speed table) are in `docs/usage.md`.
+Full usage notes (settings, commands, speed table) are in `code/docs/usage.md`.
 
 ## Reproducing the Results
 1. Download the Library Dataset images and labels (see the README of the dataset's repository) and put the images on Google Drive under `shelf-study/`.

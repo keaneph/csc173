@@ -1,6 +1,6 @@
 # Shelf Scanner (books)
 
-![A shelf being scanned: the lamp passes over the spines and each book locks in as it is identified](../demo/scan.gif)
+![A shelf being scanned: the lamp passes over the spines and each book locks in as it is identified](../../demo/scan.gif)
 
 Upload a photo of a bookshelf. The app finds each spine, reads it, identifies the book, and
 shows the shelf as an interactive picture: each book is outlined, a click opens the details,
@@ -12,11 +12,11 @@ shows the shelf as an interactive picture: each book is outlined, a click opens 
 |---|---|
 | `src/app/`, `src/web/` | The web app (FastAPI back end, plain JS front end) |
 | `src/tools/`, `tests/` | The study tools and 103 automated tests (10 of them need PyTorch and are skipped without it) |
-| `notebooks/shelf_scanner_colab.ipynb` | The Colab notebook: cells 1 to 5 run the app, cells 6 onward run the study. In Colab, cell 2 clones this repository. |
+| `../notebooks/shelf_scanner_colab.ipynb` | The Colab notebook: cells 1 to 5 run the app, cells 6 onward run the study. In Colab, cell 2 clones this repository. |
 | `paper/` | The paper in IEEE conference format (PDF) and its LaTeX source (upload `.tex`, `IEEEtran.cls` and `detail.png` to Overleaf) |
 | `LICENSE`, `CITATION.cff` | MIT licence for this project's code (models, data and fonts keep their own terms); how to cite it |
-| `docs/` | This guide, the proposal and the progress report |
-| `demo/`, `images/`, `results/`, `samples/` | The scan recordings, figures, saved result tables and the demo shelf photo |
+| `docs/` | This guide |
+| `../demo/`, `../images/`, `../results/`, `samples/` | The scan recordings, figures, saved result tables and the demo shelf photo |
 | `requirements/` | Extra requirements: `sam3.txt` (GPU segmenter) and `dev.txt` (tests and figures) |
 
 The study's data and results are not in this folder: they live in Google Drive under `MyDrive/shelf-study/`
@@ -25,22 +25,22 @@ The study's data and results are not in this folder: they live in Google Drive u
 ## Run it on Colab (GPU)
 
 1. Runtime, Change runtime type, T4 GPU. Add your Hugging Face token as the Colab secret `HF_TOKEN` (with access to facebook/sam3).
-2. File, Upload notebook: `notebooks/shelf_scanner_colab.ipynb`. Run cells 1 to 4; cell 2 clones this repository from GitHub.
+2. File, Upload notebook: `final-project/notebooks/shelf_scanner_colab.ipynb`. Run cells 1 to 4; cell 2 clones this repository from GitHub.
 3. Optional: cells 6 and 7 for the study's Strictness setting and the library catalogue. Then run cell 5 and open its link.
 
 ## Running the tools
 
-The code lives in `src/`. `./run.sh` and the tests set the path for you. For `python -m tools...` commands, run them from the `final-project/` folder with `PYTHONPATH=src` (on Windows PowerShell: `$env:PYTHONPATH="src"`).
+The code lives in `src/`. `./run.sh` and the tests set the path for you. For `python -m tools...` commands, run them from the `final-project/code/` folder with `PYTHONPATH=src` (on Windows PowerShell: `$env:PYTHONPATH="src"`).
 
 ## Run it locally (CPU)
 
 ```bash
-python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # Python 3.12+
+python3 -m venv .venv && .venv/bin/pip install -r ../requirements.txt   # Python 3.12+
 ./run.sh --demo        # offline: built-in demo shelf + a 20-book demo catalogue
 SHELF_CONTACT_EMAIL=you@example.com ./run.sh   # real lookups on Open Library
 ```
 
-On Windows, `run.sh` does not work (it expects a `.venv/bin` folder). In PowerShell, after `pip install -r requirements.txt`:
+On Windows, `run.sh` does not work (it expects a `.venv/bin` folder). In PowerShell, after `pip install -r ../requirements.txt`:
 
 ```powershell
 $env:SHELF_CATALOG="fake"; $env:PYTHONPATH="src"   # demo mode; leave SHELF_CATALOG unset for real lookups
