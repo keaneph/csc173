@@ -99,7 +99,33 @@ A perfect normalization is worth +3.7 chrF (1.0 to 6.5). The dictionary gives +2
 ![Translation chrF](images/translation_chrf.png)
 
 ### Demo
-Try the model: [keaneph/cebuano-shortcut-byt5 on Hugging Face](https://huggingface.co/keaneph/cebuano-shortcut-byt5). The Gradio app in `demo/` shows the dictionary output and the ByT5 output side by side, with changed words highlighted.
+The web app takes a Bisaya message the way you would text it, restores the shortcuts, highlights each changed word, and translates the message to Japanese and English with and without normalization (translator: Meta NLLB-200, used only for the demo).
+
+![Walkthrough](demo/demo_walkthrough.gif)
+
+Here `dli` becomes `dili` and `txt lng` becomes `text lang`. Without normalization the Japanese translation falls apart; after normalization it reads as a normal sentence.
+
+![Normalize and translate](images/app_normalize.png)
+
+A second example, and a case where the model is wrong: it changes `kalamiii` to `kalami`, which is a different word.
+
+![Thank-you example](images/app_thankyou.png)
+
+![Limitation: kalamiii](demo/demo_limitation.gif)
+
+![Limitation screenshot](images/app_limitation.png)
+
+- Full demo video with English and Japanese subtitles: [`demo/COIL_demo_subtitled.mp4`](demo/COIL_demo_subtitled.mp4)
+- Model on Hugging Face: [keaneph/cebuano-shortcut-byt5](https://huggingface.co/keaneph/cebuano-shortcut-byt5)
+
+### Presentation (10th Collaborative Online International Learning)
+Slides, in English and Japanese: [`demo/COIL_slides.pdf`](demo/COIL_slides.pdf) and [`demo/COIL_slides.pptx`](demo/COIL_slides.pptx).
+
+| | |
+|---|---|
+| ![Introduction](images/slides/slide2.png) | ![Existing work](images/slides/slide3.png) |
+| ![Methodology](images/slides/slide4.png) | ![Real vs synthetic results](images/slides/slide5.png) |
+| ![Translation results](images/slides/slide6.png) | ![Summary](images/slides/slide7.png) |
 
 ## Discussion
 - **Strengths:** results use frozen, hashed test data run once, paired bootstrap intervals, and several baselines including an LLM.
