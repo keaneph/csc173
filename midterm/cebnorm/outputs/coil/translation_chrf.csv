@@ -1,0 +1,6 @@
+translator input,chrF,CI low,CI high
+Raw (as typed),32.8,29.4,36.6
+S1 dictionary,34.9,31.4,38.6
+S2 ByT5,34.4,30.8,38.1
+S4 ByT5 + 40 real,34.6,31.2,38.3
+Perfect (human),36.5,32.7,40.3

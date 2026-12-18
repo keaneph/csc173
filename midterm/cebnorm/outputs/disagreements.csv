@@ -1,0 +1,5 @@
+id,pos,token,changed_a,full_form_a,family_a,ambiguous_a,note_a,annotator_a,changed_b,full_form_b,family_b,ambiguous_b,note_b,annotator_b
+real-0004,4,DC?,yes,discord,F5,,,both,no,,,,,both
+real-0005,1,sig,yes,sige og,F6,yes,sigeg/sige,both,yes,sige ug,F6,yes,,both
+real-0159,5,wawarts,yes,kwarta,other,,slang,both,no,,,,slang,both
+real-0197,4,wawarts,yes,kwarta,other,,slang,both,no,,,,slang,both

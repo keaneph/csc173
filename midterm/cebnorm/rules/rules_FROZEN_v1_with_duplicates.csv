@@ -1,0 +1,288 @@
+full,short,family
+lang,lng,F1
+dili,dli,F1
+karon,krn,F1
+wala,wla,F1
+kana,kna,F1
+ganahan,gnhn,F1
+ganahan,ganhan,F1
+salamat,slmt,F1
+salamat,slamat,F1
+kinsa,knsa,F1
+diri,dri,F1
+didto,dto,F1
+diha,dha,F1
+dinhi,dnhi,F1
+pud,pd,F1
+sad,sd,F1
+jud,jd,F1
+gyud,gyd,F1
+man,mn,F1
+lagi,lgi,F1
+sige,sge,F1
+siya,sya,F1
+niya,nya,F1
+mangaon,mngaon,F1
+magkita,mgkita,F1
+nimo,nmo,F1
+nako,nko,F1
+ninyo,nnyo,F1
+imong,imng,F1
+akong,akng,F1
+ilang,ilng,F1
+tanan,tnn,F1
+tanan,tnan,F1
+daghan,dghn,F1
+daghan,dghan,F1
+gamay,gmay,F1
+hinay,hnay,F1
+balay,blay,F1
+klase,klse,F1
+buntag,bntag,F1
+hapon,hpon,F1
+kagahapon,kghapon,F1
+adlaw,adlw,F1
+kapoy,kpoy,F1
+nindot,nndot,F1
+sakto,skto,F1
+gusto,gsto,F1
+ngano,ngno,F1
+nganong,ngnong,F1
+tingali,tngali,F1
+murag,mrag,F1
+basin,bsin,F1
+para,pra,F1
+kay,ky,F1
+kumusta,kmusta,F1
+nakauli,nkauli,F1
+nakakaon,nkakaon,F1
+maglakaw,mglakaw,F1
+mangayo,mngayo,F1
+makaadto,mkaadto,F1
+makauli,mkauli,F1
+makaabot,mkaabot,F1
+unsa,nsa,F2
+unsay,nsay,F2
+unsaon,saon,F2
+unsaon,nsaon,F2
+unya,nya,F2
+ikaw,kaw,F2
+karon,ron,F2
+wala,la,F2
+ganahan,nahan,F2
+ambot,mbot,F2
+ambot,bot,F2
+hulat,lat,F2
+ayaw,yaw,F2
+paminaw,minaw,F2
+kanus-a,nusa,F2
+amigo,migo,F2
+amigo,mego,F2
+amiga,miga,F2
+amiga,mega,F2
+ig-agaw,gaw,F2
+sige,ge,F2
+sige,geh,F2
+sige,g,F2
+sulod,sud,F2
+salamat,lamat,F2
+dili,di,F2
+unta,nta,F2
+eskwelahan,skwelahan,F2
+eskwela,skwela,F2
+mangaon,ngaon,F2
+tingali,ngali,F2
+pare,pre,F2
+kumusta,musta,F2
+sige,cge,F3
+siya,cya,F3
+sila,cla,F3
+siguro,cguro,F3
+siguro,cgro,F3
+si,c,F3
+kaayo,kaau,F3
+kaayo,kau,F3
+maayo,maau,F3
+dili,dle,F3
+lagi,lge,F3
+basin,bacin,F3
+please,pls,F5
+please,plz,F5
+thanks,tnx,F5
+thanks,thnx,F5
+thanks,thx,F5
+thank you,ty,F5
+thank you,tenkyu,F5
+because,bcoz,F5
+because,coz,F5
+because,cuz,F5
+because,bcos,F5
+because,bc,F5
+busy,bc,F5
+you,u,F5
+your,ur,F5
+are,r,F5
+why,y,F5
+what,wat,F5
+what,wht,F5
+where,wer,F5
+when,wen,F5
+tomorrow,tmr,F5
+tomorrow,tmrw,F5
+love,luv,F5
+happy,hapi,F5
+sorry,sori,F5
+sorry,sry,F5
+really,rly,F5
+people,ppl,F5
+message,msg,F5
+text,txt,F5
+picture,pic,F5
+pictures,pics,F5
+okay,k,F5
+okay,kk,F5
+okay,oks,F5
+okay,oki,F5
+okay,okie,F5
+okay,okey,F5
+alright,ayt,F5
+alright,alr,F5
+about,abt,F5
+birthday,bday,F5
+congratulations,gratz,F5
+congratulations,grats,F5
+congratulations,congrats,F5
+congratulations,congratz,F5
+seriously,srsly,F5
+probably,prolly,F5
+favorite,fave,F5
+favorite,fav,F5
+schedule,sched,F5
+just,jst,F5
+know,knw,F5
+don't,dnt,F5
+nothing,nthng,F5
+something,smthng,F5
+something,smth,F5
+something,sumthing,F5
+school,skul,F5
+phone,fone,F5
+answer,ans,F5
+tonight,tnyt,F5
+with,w,F5
+with,w/,F5
+without,wo,F5
+without,w/o,F5
+anyway,anw,F5
+good morning,gm,F5
+good night,gn,F5
+right now,rn,F5
+never mind,nvm,F5
+see you,cu,F5
+mao na,maona,F6
+mao ra,maora,F6
+mao ba,maoba,F6
+naa ka,naaka,F6
+asa ka,asaka,F6
+asa man,asaman,F6
+asa na,asana,F6
+wala ko,wako,F6
+wala ko,walako,F6
+wala na,wana,F6
+wala na,walana,F6
+unsa man,saman,F6
+dili ko,diko,F6
+dili na,dina,F6
+sige na,cgena,F6
+sige lang,gelang,F6
+sige lang,cgelang,F6
+ayaw na,ayawna,F6
+ayaw na,yawna,F6
+ayaw na,ayna,F6
+ikaw ra,kawra,F6
+hala ka,laka,F6
+unya na,nyana,F6
+hinay-hinay,hinay2,F7
+dali-dali,dali2,F7
+gamay-gamay,gamay2,F7
+lain-lain,lain2,F7
+sige-sige,sige2,F7
+kaon-kaon,kaon2,F7
+lakaw-lakaw,lakaw2,F7
+duha-duha,duha2,F7
+istorya-istorya,istorya2,F7
+tagsa-tagsa,tagsa2,F7
+usa-usa,usa2,F7
+balik-balik,balik2,F7
+sakto,sak2,F7
+gusto,gus2,F7
+today,2day,F7
+tonight,2nyt,F7
+tonight,ton8,F7
+tomorrow,2mrw,F7
+to,2,F7
+for,4,F7
+forever,4ever,F7
+before,b4,F7
+great,gr8,F7
+later,l8r,F7
+wait,w8,F7
+everyone,every1,F7
+someone,some1,F7
+anyone,any1,F7
+no one,no1,F7
+thank you,10q,F7
+ako,aq,F8
+ako,aqo,F8
+ako,akoh,F8
+ko,q,F8
+salamat,zalamat,F8
+salamat,xalamat,F8
+sige,zige,F8
+sige,xge,F8
+siya,xa,F8
+unsa,unza,F8
+unsa,unxa,F8
+unsa,unsah,F8
+asa,aza,F8
+asa,axa,F8
+asa,asah,F8
+kinsa,kinza,F8
+kinsa,kinxa,F8
+basin,bazin,F8
+basta,bazta,F8
+sus,zus,F8
+lisod,lizod,F8
+kumusta,kumuzta,F8
+kumusta,mzta,F8
+kumusta,muzta,F8
+kaayo,kaayoh,F8
+kaayo,qaayo,F8
+nako,nakoh,F8
+ka,kah,F8
+na,nah,F8
+ra,rah,F8
+pa,pah,F8
+ta,tah,F8
+kita,kitah,F8
+kamo,kamoh,F8
+mao,maoh,F8
+dili,dilih,F8
+wala,walah,F8
+naa,naah,F8
+kumusta,mzta,F8
+kumusta,muzta,F8
+kaayo,kaayoh,F8
+kaayo,qaayo,F8
+nako,nakoh,F8
+ka,kah,F8
+na,nah,F8
+ra,rah,F8
+pa,pah,F8
+ta,tah,F8
+kita,kitah,F8
+kamo,kamoh,F8
+mao,maoh,F8
+dili,dilih,F8
+wala,walah,F8
+naa,naah,F8

@@ -1,0 +1,4 @@
+system,ERR,fixed_%,overcorrection_%,detect_P_%,detect_R_%,detect_F1_%,exact_match_%,shortcuts
+S0 no change,0.0,0.0,0.0,0.0,0.0,0.0,24.5,163
+S1 dictionary,0.933,96.933,0.247,96.45,100.0,98.193,94.5,163
+S2 ByT5,-14.104,3.067,94.737,6.607,100.0,12.395,1.5,163

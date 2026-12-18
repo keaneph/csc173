@@ -1,0 +1,7 @@
+F1: 58 rows with 5+ hits
+F2: 31 rows with 5+ hits
+F3: 12 rows with 5+ hits
+F5: 38 rows with 5+ hits
+F6: 16 rows with 5+ hits
+F7: 13 rows with 5+ hits
+F8: 37 rows with 5+ hits

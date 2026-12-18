@@ -1,0 +1,161 @@
+row,id,who,message,english
+1,real-0172,Person 1,ta kaon,let's eat
+2,real-0061,Person 1,grabi ka init,it's so hot
+3,real-0011,Person 1,murag nice lagi na nga suggestion,that suggestion seems nice
+4,real-0145,Person 1,asa ka,where are you?
+5,real-0161,Person 1,"sory, wa ko money","sorry, I don't have money"
+6,real-0053,Person 1,g ra ko bai,"I'm good, bro"
+7,real-0126,Person 1,sunod nako bai. busog paman gd ko bai,"I'll go next, bro. I'm still full"
+8,real-0107,Person 1,"ahnaman ka, nsanaman imo ginabuhat","where are you, what are you doing?"
+9,real-0074,Person 1,dula mo unya?,are you guys playing later?
+10,real-0114,Person 1,oy musta naman ka bai,"hey, how are you, bro?"
+11,real-0106,Person 1,lantawa guys unsa akong napalit,"look, guys, at what I bought"
+12,real-0096,Person 1,ah ka ron? gaunsa ka?,what about you? What are you doing?
+13,real-0104,Person 1,naa koy chika,I have some gossip
+14,real-0146,Person 1,pasend sa assignment please,please send the assignment
+15,real-0044,Person 1,"naa pako gibuhat sa haws, chat ko nimo later","I'm still doing something at home, I'll chat you later"
+16,real-0001,Person 1,amping pauli,take care going home
+17,real-0162,Person 1,ah giahak mb nakalimot jd ko sa imo gi ingon bai,"damn, my bad, I really forgot what you told me, bro"
+18,real-0193,Person 1,yoooo awa gani,"yoooo, look"
+19,real-0017,Person 1,"musta naman ka diha, buhi paka","how are you there, are you still alive?"
+20,real-0081,Person 1,codm boi,"CODM, bro"
+21,real-0103,Person 1,"bai, k raka? nsa nmn ka dira","bro, are you okay? What are you doing there?"
+22,real-0039,Person 1,naa kay pic atong assignment ganina? papasa bi,do you have a picture of the assignment earlier? Send it
+23,real-0157,Person 1,dula ta bai,"let's play, bro"
+24,real-0177,Person 1,unya nlng busy pa ko,"later, I'm still busy"
+25,real-0136,Person 1,igang kaayo,it's extremely hot
+26,real-0079,Person 1,"gutom man, papalit ko pagkaon bi","I'm hungry, please buy me some food"
+27,real-0116,Person 1,nahan ko sa imo gipost,I like what you posted
+28,real-0020,Person 1,boss mangayo kog answer,"boss, can I get the answer?"
+29,real-0015,Person 1,pass lang sa wa pa wawarts,"I'll pass for now, I don't have money yet"
+30,real-0178,Person 1,ay sige kana nice na,"okay, sure, that's nice"
+31,real-0147,Person 1,"mb bai, wa nako nabuhat tung imo giingon","my bad, bro, I didn't do what you told me"
+32,real-0180,Person 1,amping bai,"take care, bro"
+33,real-0066,Person 1,padung nako,I'm on my way
+34,real-0085,Person 1,thanks man,"thanks, man"
+35,real-0166,Person 1,busy pa ko rn chat ra ko taod taod,"I'm still busy right now, I'll chat later"
+36,real-0047,Person 1,te la nko money huhu,"sis, I don't have money anymore, huhu"
+37,real-0105,Person 1,omg bai naa koy chika bai,"OMG bro, I have some gossip"
+38,real-0080,Person 1,gutom man ngaon ta,"I'm hungry, let's eat"
+39,real-0055,Person 1,duwa ta unya bai,"let's play later, bro"
+40,real-0197,Person 1,pass lng sa way wawarts,"I'll pass for now, I have no money"
+41,real-0086,Person 1,aha ka karon?,where are you right now?
+42,real-0119,Person 1,naa koi tea baiiiiiii,"I have some gossip, brooooo"
+43,real-0110,Person 1,valo g,"Valorant, let's go"
+44,real-0134,Person 1,"grabe gutom na kaayo, kaon ta","I'm really hungry, let's eat"
+45,real-0143,Person 1,te naa ka assignment pa send pls,"sis, do you have the assignment? Send it please"
+46,real-0034,Person 1,going na,I'm going now
+47,real-0019,Person 1,coming,I'm coming
+48,real-0141,Person 1,bai musta na?,"bro, how are you?"
+49,real-0124,Person 1,amping mo pauli,"take care going home, guys"
+50,real-0176,Person 1,"bai, naa kay kopya sa assignment?","bro, do you have a copy of the assignment?"
+51,real-0064,Person 1,yoo nays lagi na imo gipalit,"yoo, what you bought is really nice"
+52,real-0084,Person 1,ay shet sorry bai nakalimot jud ko. buhaton ra ko to taud2,"oh shit, sorry bro, I really forgot. I'll do it later"
+53,real-0149,Person 1,naa ka copy sa assignment? pasend ko pls,do you have a copy of the assignment? Send it to me please
+54,real-0101,Person 1,"sry wait, napako gbuhat. reply rako later","sorry, wait, I'm still doing something. I'll reply later"
+55,real-0156,Person 2,"pass lang sa ko, wa pa koy wawarts","I'll pass for now, I don't have money yet"
+56,real-0073,Person 2,salamat kaayo bai librehan tika sunod,"thanks a lot, bro. I'll treat you next time"
+57,real-0028,Person 2,grabi ka init bai lamia maligog dagat,"it's so hot, bro. Let's swim in the sea"
+58,real-0185,Person 2,ganahan lagi ko ana,I really like that
+59,real-0113,Person 2,init kayo baiiii,"it's so hot, broooo"
+60,real-0052,Person 2,hala te sensh nalimot oks,"oh, sis, sorry, I forgot. Okay"
+61,real-0175,Person 2,"asa naka, nsa imo gbuhat","where are you now, what are you doing?"
+62,real-0005,Person 2,ay sig pagsinamok bai busy kay ko,"hey, stop bothering me, bro. I'm really busy"
+63,real-0030,Person 2,"otw na, traffic kaayo dari","I'm on the way, it's very traffic here"
+64,real-0184,Person 2,laro unya oh?,wanna play later?
+65,real-0100,Person 2,asa mo,where are you guys?
+66,real-0099,Person 2,zero jd ko ron bai,"I'm completely broke right now, bro"
+67,real-0132,Person 2,im broke,I'm broke
+68,real-0125,Person 2,aha ka bai? gaunsa ka?,"where are you, bro? What are you doing?"
+69,real-0199,Person 2,"hello, naa ka copy sa assignment? pede mangayo if ever","hello, do you have a copy of the assignment? Can I ask for it?"
+70,real-0135,Person 2,"padung nako, traffic kaayo","I'm on my way, it's very traffic"
+71,real-0179,Person 2,lamat kaayo ganiha bai,"thanks a lot earlier, bro"
+72,real-0121,Person 2,ggs grabe ka init,"GGs, it's so hot"
+73,real-0035,Person 2,salamat kaayu sa imo tabang bai,"thanks so much for your help, bro"
+74,real-0049,Person 2,hiiii wait lang nag assignment pako. unya rako reply,"hiiii, wait, I'm still doing my assignment. I'll reply later"
+75,real-0170,Person 2,g,let's go
+76,real-0139,Person 2,aha mo guys? ga unsa mo?,where are you guys? What are you doing?
+77,real-0150,Person 2,"sorry kaayo bai, nka limot ko, mb","I'm really sorry, bro. I forgot, my bad"
+78,real-0133,Person 2,padung na hulat,"I'm on my way, wait"
+79,real-0128,Person 2,sorry te kalimot ko,"sorry, sis, I forgot"
+80,real-0022,Person 2,amping mo!!,"take care, guys!!"
+81,real-0082,Person 2,gutom nmn ta kaon ta bai samann,"we're hungry, let's eat, bro. Come on"
+82,real-0078,Person 2,naa naka boi? ahak traffic pa kayo diris tambo.,"are you there already, bro? Damn, it's still very traffic in Tambo."
+83,real-0010,Person 2,ta g dula ta unya bai,"let's go, let's play later, bro"
+84,real-0083,Person 2,nakalimot ko bai sorry kaayuuuu,"I forgot, bro, I'm so sorry"
+85,real-0165,Person 2,amping dol hinay hinay lang,"take care, dude. Take it easy"
+86,real-0120,Person 2,gutom much ngaon ta,"I'm very hungry, let's eat"
+87,real-0090,Person 2,ah astang inita pd,"damn, it's extremely hot too"
+88,real-0069,Person 2,alimuota sa kainit ron oy,it's unbearably hot right now
+89,real-0054,Person 2,sorry naa pa koy gihimo,"sorry, I'm still doing something"
+90,real-0091,Person 2,"la pa koy kwarta mn, bawi rko","I don't have money yet, I'll make it up to you later"
+91,real-0095,Person 2,"gutom na, palit tag makaon","I'm hungry, let's buy some food"
+92,real-0042,Person 2,geww,"okay, sure, let's go"
+93,real-0094,Person 2,aha ka krn?,where are you right now?
+94,real-0117,Person 2,"hii, musta naman ka?","hii, how are you?"
+95,real-0200,Person 2,chat rako unya,I'll chat later
+96,real-0158,Person 2,bai nakoy iingon saimo,"bro, I have something to tell you"
+97,real-0026,Person 2,ahak inita,"damn, it's hot"
+98,real-0181,Person 2,oy pasensya kaayo nakalimot ko sa imo gipabuhat,"hey, I'm really sorry, I forgot what you asked me to do"
+99,real-0148,Person 2,"k rako ani, ayos mn","I'm okay with this, it's fine"
+100,real-0075,Person 2,guyss nakoy chikaaaaa,"guys, I have some gossip"
+101,real-0059,Person 2,nice lagi tong gisuot nimo sa imong story boi ay,"what you wore in your story was really nice, bro"
+102,real-0153,Person 2,oi musta na ka dira? buhi pa ka?,"hey, how are you there? Are you still alive?"
+103,real-0018,Person 2,gutom mn palit ka pagkaon?,"I'm hungry, will you buy some food?"
+104,real-0050,Person 2,grabe abg init karon mamaak,"it's extremely hot right now, it's scorching"
+105,real-0093,Person 2,pa send link,send the link please
+106,real-0076,Person 2,thanks so muchhh,thanks so muchhh
+107,real-0142,Person 2,"oyyy, kumusta man kaaa baii??","heyyy, how are youuu, bro??"
+108,real-0021,Person 3,halo musta,"hello, how are you?"
+109,real-0097,Person 3,"padulong nako bai, traffic kayo","I'm on my way, bro, it's very traffic"
+110,real-0032,Person 3,g,let's go
+111,real-0138,Person 3,sorry boss way kwarta,"sorry boss, I don't have money"
+112,real-0118,Person 3,"sorry kaayo basin ma late ko, hapit nko","I'm really sorry, I might be late, I'm almost there"
+113,real-0012,Person 3,aha ka ron boss?,"where are you now, boss?"
+114,real-0068,Person 3,amping boss,"take care, boss"
+115,real-0089,Person 3,gege payr,"okay, let's go"
+116,real-0092,Person 3,amping pauli,take care going home
+117,real-0025,Person 3,aha ug ga unsa man ka?,where are you and what are you doing?
+118,real-0098,Person 3,"huhuhuuh gutom kaayo, nahan ka magbuy food?","huhuhu, I'm really hungry. Do you want to buy food?"
+119,real-0183,Person 3,dula ta unya bi saman,"let's play later, come on"
+120,real-0191,Person 3,lamat ato ganiha,thanks for earlier
+121,real-0087,Person 3,dula ta guyss or watch ta movie,"let's play, guys, or watch a movie"
+122,real-0182,Person 3,teh weyt lng,"sis, wait a moment"
+123,real-0040,Person 3,lamat kaayo ganina bai,"thanks a lot earlier, bro"
+124,real-0169,Person 3,ta g,let's go
+125,real-0088,Person 3,bai padung nako.,"bro, I'm on my way."
+126,real-0186,Person 3,oy kamusta naman ka,"hey, how are you?"
+127,real-0041,Person 3,oy musta man ka dugay dugay nata wa kasturya,"hey, how are you? It's been a long time since we talked"
+128,real-0002,Person 3,libre ka unya gabii? dula ta,are you free later tonight? Let's play
+129,real-0072,Person 3,bai madugay guro ko kay traffic kaayo,"bro, I might be late because the traffic is really bad"
+130,real-0151,Person 3,hellooo! thank you kaayo ganina ay huhu,"hellooo! Thank you so much earlier, huhu"
+131,real-0115,Person 3,chuya ana oy aha ka kapalit ana,that's so cool! Where did you buy that?
+132,real-0057,Person 3,amping,take care
+133,real-0108,Person 3,hala sorry kaayoooo,"oh, I'm so sorryyyy"
+134,real-0192,Person 3,salamat kaayo,thank you so much
+135,real-0167,Person 3,omg,OMG
+136,real-0051,Person 3,busy pako oy,I'm still busy
+137,real-0144,Person 3,bai naa kay kopya sa assignment? pa send ko bi wala ra ba ko ka kopya da,"bro, do you have a copy of the assignment? Send it, I wasn't able to copy it"
+138,real-0198,Person 3,pa share,share it please
+139,real-0155,Person 3,ganahan kyko sa imo na buy,I really like what you bought
+140,real-0130,Person 3,"naa kay copy sa assignment, pasend ko pls",do you have a copy of the assignment? Send it to me please
+141,real-0060,Person 3,naa koi reco nimo baiii ganahan kayko ani,"I have a recommendation for you, bro. I really like this"
+142,real-0056,Person 3,booiii dula ta unya ta? or kundi laag nalang ta hahahahahha,"brooo, should we play later? Or let's just hang out hahaha"
+143,real-0024,Person 3,bai mrag hilom lagi kay ka. okay ra ka bai?,"bro, you seem quiet. Are you okay?"
+144,real-0008,Person 3,gutoma oi palit tag makaon ta?,"I'm hungry, should we buy food?"
+145,real-0009,Person 3,"pass lang sa, la koy money","I'll pass for now, I don't have money"
+146,real-0109,Person 3,lamat bai,"thanks, bro"
+147,real-0152,Person 3,ampinggg,take careee
+148,real-0023,Person 3,ah giahak ka init pud karon oi,"damn, it's so hot right now"
+149,real-0140,Person 3,bai sorry kalimot jud ko,"bro, sorry, I really forgot"
+150,real-0174,Person 3,padung nako pero murag ma late ko kay traffic ayo,"I'm on my way, but I might be late because the traffic is really bad"
+151,real-0027,Person 3,"yooo, musta naman?","yooo, how are you?"
+152,real-0189,Person 3,boi aha ka? nakay gibuhat?,"bro, where are you? Are you doing something?"
+153,real-0036,Person 3,g nako baiii,"I'm ready, brooo"
+154,real-0058,Person 3,"nya npud ko, napakoy gibuhat","me again, I'm still doing something"
+155,real-0063,Person 3,mb kalimot ko,"my bad, I forgot"
+156,real-0071,Person 3,mana kag kaon?,are you done eating?
+157,real-0190,Person 3,"yooo, gaunsa ka?","yooo, what are you doing?"
+158,real-0007,Person 3,agad ra ko ninyo bai,"I'll just follow you guys, bro"
+159,real-0029,Person 3,boi nakay copy atong assignment? pa send ko plsss,"bro, do you have a copy of that assignment? Send it please"
+160,real-0164,Person 3,bai ganahan kay ko sa ako gi order bai,"bro, I really like what I ordered"

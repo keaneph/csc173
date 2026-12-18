@@ -1,0 +1,207 @@
+participant,prompt_no,prompt,province,share_ok,text,
+P01,1,Scenario 1: You are running late to meet a friend because of heavy traffic. Send them a message telling them you are on the way.,Iligan City,FALSE,Padung nako,done
+P01,3,"Scenario 3: A friend invites you to go out to eat, but you have no money right now. Turn down the invitation.",Iligan City,FALSE,Pass lang sa wa pa wawarts,done
+P01,4,Scenario 4: Ask your friend where they are right now and what they are doing.,Iligan City,FALSE,Aha ka karon?,done
+P01,6,Scenario 6: Tell a family member or friend to take it easy and be careful on their trip home.,Iligan City,FALSE,Amping pauli,done
+P01,7,Scenario 7: Thank someone for doing you a huge favor earlier today.,Iligan City,FALSE,Salamat,done
+P01,8,Scenario 8: You are complaining to a friend about how extremely hot the weather is today.,Iligan City,FALSE,Inita kaayo oy,done
+P01,9,Scenario 9: Check in on a close friend you haven't spoken to in a few weeks just to see how they are doing.,Iligan City,FALSE,Oy kamusta naman ka,done
+P01,10,Scenario 10: Tell your friend that you really like something they recently bought or posted online.,Iligan City,FALSE,Ganahan lagi ko ana,done
+P01,11,Scenario 11: Ask a friend if they want to play a video game or hang out online later tonight.,Iligan City,FALSE,Oy dula ta or DC?,done
+P01,12,Scenario 12: You forgot to do something important that your friend reminded you about. Send a quick apology.,Iligan City,FALSE,Oy pasensya kaayo nakalimot ko sa imo gipabuhat,done
+P01,13,Scenario 13: Tell someone that you are currently busy doing schoolwork or chores and will reply to them later.,Iligan City,FALSE,Busy pako oy,done
+P01,14,Scenario 14: Send a message expressing that you are feeling really hungry and asking if they want to buy food.,Iligan City,FALSE,"Gutom man, papalit ko pagkaon bi",done
+P01,15,"Scenario 15: Give a short, informal agreement/confirmation to a plan someone just suggested to you.",Iligan City,FALSE,Murag nice lagi na nga suggestion,done
+P02,1,Scenario 1: You are running late to meet a friend because of heavy traffic. Send them a message telling them you are on the way.,"Iligan City, Lanao Del Norte",FALSE,"Padulong nako bai, traffic kayo",done
+P02,2,Scenario 2: Ask a classmate if they have a copy of the assignment for your class and kindly ask them to send it to you.,"Iligan City, Lanao Del Norte",FALSE,Naa kay copy sa assignment bai? Pwede magpasend?,done
+P02,3,"Scenario 3: A friend invites you to go out to eat, but you have no money right now. Turn down the invitation.","Iligan City, Lanao Del Norte",FALSE,"Dli ko bai, was wawarts rn…",done
+P02,4,Scenario 4: Ask your friend where they are right now and what they are doing.,"Iligan City, Lanao Del Norte",FALSE,Aha ka bai? Gaunsa ka?,done
+P02,5,Scenario 5: You just found out some very surprising or exciting news. Express your reaction to a friend.,"Iligan City, Lanao Del Norte",FALSE,Naa koi tea baiiiiiii,done
+P02,6,Scenario 6: Tell a family member or friend to take it easy and be careful on their trip home.,"Iligan City, Lanao Del Norte",FALSE,Amping mo!!,done
+P02,7,Scenario 7: Thank someone for doing you a huge favor earlier today.,"Iligan City, Lanao Del Norte",FALSE,Salamat baiii!!,done
+P02,8,Scenario 8: You are complaining to a friend about how extremely hot the weather is today.,"Iligan City, Lanao Del Norte",FALSE,Init kayo baiiii,done
+P02,9,Scenario 9: Check in on a close friend you haven't spoken to in a few weeks just to see how they are doing.,"Iligan City, Lanao Del Norte",FALSE,"Oyyy, kumusta man kaaa baii??",done
+P02,10,Scenario 10: Tell your friend that you really like something they recently bought or posted online.,"Iligan City, Lanao Del Norte",FALSE,Naa koi reco nimo baiii ganahan kayko ani,done
+P02,11,Scenario 11: Ask a friend if they want to play a video game or hang out online later tonight.,"Iligan City, Lanao Del Norte",FALSE,Laro unya oh?,done
+P02,12,Scenario 12: You forgot to do something important that your friend reminded you about. Send a quick apology.,"Iligan City, Lanao Del Norte",FALSE,Nakalimot ko bai sorry kaayuuuu,done
+P02,13,Scenario 13: Tell someone that you are currently busy doing schoolwork or chores and will reply to them later.,"Iligan City, Lanao Del Norte",FALSE,"Naa pako gibuhat sa haws, chat ko nimo later",done
+P02,14,Scenario 14: Send a message expressing that you are feeling really hungry and asking if they want to buy food.,"Iligan City, Lanao Del Norte",FALSE,Gutom bais,done
+P02,15,"Scenario 15: Give a short, informal agreement/confirmation to a plan someone just suggested to you.","Iligan City, Lanao Del Norte",FALSE,G nako baiii,done
+P03,1,Scenario 1: You are running late to meet a friend because of heavy traffic. Send them a message telling them you are on the way.,Iligan City,FALSE,bai madugay guro ko kay traffic kaayo,done
+P03,2,Scenario 2: Ask a classmate if they have a copy of the assignment for your class and kindly ask them to send it to you.,Iligan City,FALSE,bai naa kay kopya sa assignment? pa send ko bi wala ra ba ko ka kopya da,done
+P03,3,"Scenario 3: A friend invites you to go out to eat, but you have no money right now. Turn down the invitation.",Iligan City,FALSE,sunod nako bai. busog paman gd ko bai,done
+P03,4,Scenario 4: Ask your friend where they are right now and what they are doing.,Iligan City,FALSE,aha ug ga unsa man ka?,done
+P03,5,Scenario 5: You just found out some very surprising or exciting news. Express your reaction to a friend.,Iligan City,FALSE,OMG BAI NAA KOY CHIKA BAI,done
+P03,6,Scenario 6: Tell a family member or friend to take it easy and be careful on their trip home.,Iligan City,FALSE,amping ka bai pag hinay2 lang dira pag uli.,done
+P03,7,Scenario 7: Thank someone for doing you a huge favor earlier today.,Iligan City,FALSE,salamat kaayu sa imo tabang bai,done
+P03,8,Scenario 8: You are complaining to a friend about how extremely hot the weather is today.,Iligan City,FALSE,grabi ka init bai lamia maligog dagat,done
+P03,9,Scenario 9: Check in on a close friend you haven't spoken to in a few weeks just to see how they are doing.,Iligan City,FALSE,bai mrag hilom lagi kay ka. okay ra ka bai?,done
+P03,10,Scenario 10: Tell your friend that you really like something they recently bought or posted online.,Iligan City,FALSE,bai ganahan kay ko sa ako gi order bai,done
+P03,11,Scenario 11: Ask a friend if they want to play a video game or hang out online later tonight.,Iligan City,FALSE,ta g dula ta unya bai,done
+P03,12,Scenario 12: You forgot to do something important that your friend reminded you about. Send a quick apology.,Iligan City,FALSE,ah giahak mb nakalimot jd ko sa imo gi ingon bai,done
+P03,13,Scenario 13: Tell someone that you are currently busy doing schoolwork or chores and will reply to them later.,Iligan City,FALSE,ay sig pagsinamok bai busy kay ko,done
+P03,14,Scenario 14: Send a message expressing that you are feeling really hungry and asking if they want to buy food.,Iligan City,FALSE,"gutom nmn, ta kaon ta bai samann?",done
+P03,15,"Scenario 15: Give a short, informal agreement/confirmation to a plan someone just suggested to you.",Iligan City,FALSE,agad ra ko ninyo bai,done
+P04,1,Scenario 1: You are running late to meet a friend because of heavy traffic. Send them a message telling them you are on the way.,Iligan City,FALSE,Naa naka boi? Ahak traffic pa kayo diris tambo.,done
+P04,2,Scenario 2: Ask a classmate if they have a copy of the assignment for your class and kindly ask them to send it to you.,Iligan City,FALSE,Boi nakay copy atong assignment? Pa send ko plsss,done
+P04,3,"Scenario 3: A friend invites you to go out to eat, but you have no money right now. Turn down the invitation.",Iligan City,FALSE,Pass lang sa boss kay wa pakoy kwarta,done
+P04,4,Scenario 4: Ask your friend where they are right now and what they are doing.,Iligan City,FALSE,Boi aha ka? Nakay gibuhat?,done
+P04,6,Scenario 6: Tell a family member or friend to take it easy and be careful on their trip home.,Iligan City,FALSE,Amping nya mo pauli boi,done
+P04,7,Scenario 7: Thank someone for doing you a huge favor earlier today.,Iligan City,FALSE,Hellooo! Thank you kaayo ganina ay huhu,done
+P04,8,Scenario 8: You are complaining to a friend about how extremely hot the weather is today.,Iligan City,FALSE,Ah giahak ka init pud karon oi,done
+P04,10,Scenario 10: Tell your friend that you really like something they recently bought or posted online.,Iligan City,FALSE,Nice lagi tong gisuot nimo sa imong story boi ay,done
+P04,11,Scenario 11: Ask a friend if they want to play a video game or hang out online later tonight.,Iligan City,FALSE,Booiii dula ta unya ta? Or kundi laag nalang ta HAHAHAHAHHA,done
+P04,12,Scenario 12: You forgot to do something important that your friend reminded you about. Send a quick apology.,Iligan City,FALSE,Ay shet sorry bai nakalimot jud ko. Buhaton ra ko to taud2,done
+P04,13,Scenario 13: Tell someone that you are currently busy doing schoolwork or chores and will reply to them later.,Iligan City,FALSE,Hiiii wait lang nag assignment pako. Unya rako reply,done
+P04,14,Scenario 14: Send a message expressing that you are feeling really hungry and asking if they want to buy food.,Iligan City,FALSE,Gutoma oi palit tag makaon ta?,done
+P04,15,"Scenario 15: Give a short, informal agreement/confirmation to a plan someone just suggested to you.",Iligan City,FALSE,Ay sige kana nice na,done
+P05,1,Scenario 1: You are running late to meet a friend because of heavy traffic. Send them a message telling them you are on the way.,Iligan,FALSE,padung nako pero murag ma late ko kay traffic ayo,done
+P05,2,Scenario 2: Ask a classmate if they have a copy of the assignment for your class and kindly ask them to send it to you.,Iligan,FALSE,"hello, naa ka copy sa assignment? pede mangayo if ever",done
+P05,3,"Scenario 3: A friend invites you to go out to eat, but you have no money right now. Turn down the invitation.",Iligan,FALSE,"sory, wa ko money",done
+P05,4,Scenario 4: Ask your friend where they are right now and what they are doing.,Iligan,FALSE,"asa naka, nsa imo gbuhat",done
+P05,5,Scenario 5: You just found out some very surprising or exciting news. Express your reaction to a friend.,Iligan,FALSE,YOOOO awa gani,done
+P05,6,Scenario 6: Tell a family member or friend to take it easy and be careful on their trip home.,Iligan,FALSE,amping pauli,done
+P05,7,Scenario 7: Thank someone for doing you a huge favor earlier today.,Iligan,FALSE,slamat kayo ganihaa,done
+P05,8,Scenario 8: You are complaining to a friend about how extremely hot the weather is today.,Iligan,FALSE,grabi ka init,done
+P05,9,Scenario 9: Check in on a close friend you haven't spoken to in a few weeks just to see how they are doing.,Iligan,FALSE,halo musta,done
+P05,10,Scenario 10: Tell your friend that you really like something they recently bought or posted online.,Iligan,FALSE,yoo nays lagi na imo gipalit,done
+P05,11,Scenario 11: Ask a friend if they want to play a video game or hang out online later tonight.,Iligan,FALSE,dula mo unya?,done
+P05,12,Scenario 12: You forgot to do something important that your friend reminded you about. Send a quick apology.,Iligan,FALSE,"am so sorry, nakalimot gyd ko",done
+P05,13,Scenario 13: Tell someone that you are currently busy doing schoolwork or chores and will reply to them later.,Iligan,FALSE,"sry wait, napako gbuhat. reply rako later",done
+P05,14,Scenario 14: Send a message expressing that you are feeling really hungry and asking if they want to buy food.,Iligan,FALSE,"gutom kayoo, palit makaon",done
+P05,15,"Scenario 15: Give a short, informal agreement/confirmation to a plan someone just suggested to you.",Iligan,FALSE,gege goods ra,done
+P06,1,Scenario 1: You are running late to meet a friend because of heavy traffic. Send them a message telling them you are on the way.,Iligan,FALSE,bai traffic madugay ko padung nako,done
+P06,2,Scenario 2: Ask a classmate if they have a copy of the assignment for your class and kindly ask them to send it to you.,Iligan,FALSE,naa kay pic atong assignment ganina? papasa bi,done
+P06,3,"Scenario 3: A friend invites you to go out to eat, but you have no money right now. Turn down the invitation.",Iligan,FALSE,pass lng sa way wawarts,done
+P06,4,Scenario 4: Ask your friend where they are right now and what they are doing.,Iligan,FALSE,ahman ka? gaunsa ka,done
+P06,6,Scenario 6: Tell a family member or friend to take it easy and be careful on their trip home.,Iligan,FALSE,amping dol hinay hinay lang,done
+P06,7,Scenario 7: Thank someone for doing you a huge favor earlier today.,Iligan,FALSE,lamat kaayo ganina bai,done
+P06,8,Scenario 8: You are complaining to a friend about how extremely hot the weather is today.,Iligan,FALSE,grabe abg init karon mamaak,done
+P06,9,Scenario 9: Check in on a close friend you haven't spoken to in a few weeks just to see how they are doing.,Iligan,FALSE,oy musta man ka dugay dugay nata wa kasturya,done
+P06,10,Scenario 10: Tell your friend that you really like something they recently bought or posted online.,Iligan,FALSE,chuya ana oy aha ka kapalit ana,done
+P06,11,Scenario 11: Ask a friend if they want to play a video game or hang out online later tonight.,Iligan,FALSE,dula ta unya bi saman,done
+P06,12,Scenario 12: You forgot to do something important that your friend reminded you about. Send a quick apology.,Iligan,FALSE,bai sorry kalimot jud ko,done
+P06,13,Scenario 13: Tell someone that you are currently busy doing schoolwork or chores and will reply to them later.,Iligan,FALSE,"busy pako, nya ra",done
+P06,14,Scenario 14: Send a message expressing that you are feeling really hungry and asking if they want to buy food.,Iligan,FALSE,"grabe gutom na kaayo, kaon ta",done
+P07,1,Scenario 1: You are running late to meet a friend because of heavy traffic. Send them a message telling them you are on the way.,Iligan,FALSE,"padung nako, traffic kaayo",done
+P07,2,Scenario 2: Ask a classmate if they have a copy of the assignment for your class and kindly ask them to send it to you.,Iligan,FALSE,naa ka copy sa assignment? pasend ko pls,done
+P07,3,"Scenario 3: A friend invites you to go out to eat, but you have no money right now. Turn down the invitation.",Iligan,FALSE,"pass lang sa ko, wa pa koy wawarts",done
+P07,4,Scenario 4: Ask your friend where they are right now and what they are doing.,Iligan,FALSE,ah ka ron? gaunsa ka?,done
+P07,6,Scenario 6: Tell a family member or friend to take it easy and be careful on their trip home.,Iligan,FALSE,"hinay hinay lang bai, amping pauli",done
+P07,7,Scenario 7: Thank someone for doing you a huge favor earlier today.,Iligan,FALSE,lamat kaayo ganiha bai,done
+P07,8,Scenario 8: You are complaining to a friend about how extremely hot the weather is today.,Iligan,FALSE,alimuota sa kainit ron oy,done
+P07,9,Scenario 9: Check in on a close friend you haven't spoken to in a few weeks just to see how they are doing.,Iligan,FALSE,oy musta naman ka bai,done
+P07,10,Scenario 10: Tell your friend that you really like something they recently bought or posted online.,Iligan,FALSE,chuya ana oy,done
+P07,11,Scenario 11: Ask a friend if they want to play a video game or hang out online later tonight.,Iligan,FALSE,libre ka unya gabii? dula ta,done
+P07,12,Scenario 12: You forgot to do something important that your friend reminded you about. Send a quick apology.,Iligan,FALSE,sorry kaayo bai nalimot nsd ko sa imong sugo,done
+P07,13,Scenario 13: Tell someone that you are currently busy doing schoolwork or chores and will reply to them later.,Iligan,FALSE,"busy pa ko rn, chat ra ko taod taod",done
+P07,14,Scenario 14: Send a message expressing that you are feeling really hungry and asking if they want to buy food.,Iligan,FALSE,"gutoma oy, kaon ka?",done
+P07,15,"Scenario 15: Give a short, informal agreement/confirmation to a plan someone just suggested to you.",Iligan,FALSE,g ra ko bai,done
+P08,1,Scenario 1: You are running late to meet a friend because of heavy traffic. Send them a message telling them you are on the way.,Iligan City,FALSE,"sorry kaayo basin ma late ko, hapit nko",done
+P08,2,Scenario 2: Ask a classmate if they have a copy of the assignment for your class and kindly ask them to send it to you.,Iligan City,FALSE,"bai, naa kay kopya sa assignment?",done
+P08,3,"Scenario 3: A friend invites you to go out to eat, but you have no money right now. Turn down the invitation.",Iligan City,FALSE,"la pa koy kwarta mn, bawi rko",done
+P08,4,Scenario 4: Ask your friend where they are right now and what they are doing.,Iligan City,FALSE,"ahnaman ka, nsanaman imo ginabuhat",done
+P08,6,Scenario 6: Tell a family member or friend to take it easy and be careful on their trip home.,Iligan City,FALSE,"yo, bantay pag uli",done
+P08,7,Scenario 7: Thank someone for doing you a huge favor earlier today.,Iligan City,FALSE,thanks man,done
+P08,8,Scenario 8: You are complaining to a friend about how extremely hot the weather is today.,Iligan City,FALSE,ah astang inita pd,done
+P08,9,Scenario 9: Check in on a close friend you haven't spoken to in a few weeks just to see how they are doing.,Iligan City,FALSE,"bai, k raka? nsa nmn ka dira",done
+P08,10,Scenario 10: Tell your friend that you really like something they recently bought or posted online.,Iligan City,FALSE,"bai, kato bitaw imo gipalit, dugay na biya ko gusto ato",done
+P08,11,Scenario 11: Ask a friend if they want to play a video game or hang out online later tonight.,Iligan City,FALSE,dula ta bai,done
+P08,12,Scenario 12: You forgot to do something important that your friend reminded you about. Send a quick apology.,Iligan City,FALSE,"sorry kaayo bai, nka limot ko, mb",done
+P08,13,Scenario 13: Tell someone that you are currently busy doing schoolwork or chores and will reply to them later.,Iligan City,FALSE,"nya npud ko, napakoy gibuhat",done
+P08,14,Scenario 14: Send a message expressing that you are feeling really hungry and asking if they want to buy food.,Iligan City,FALSE,"gutom mn, palit ka pagkaon?",done
+P08,15,"Scenario 15: Give a short, informal agreement/confirmation to a plan someone just suggested to you.",Iligan City,FALSE,"k rako ani, ayos mn",done
+P09,1,Scenario 1: You are running late to meet a friend because of heavy traffic. Send them a message telling them you are on the way.,"Gingoog City, Misamis Oriental",FALSE,Bai padung nako.,done
+P09,2,Scenario 2: Ask a classmate if they have a copy of the assignment for your class and kindly ask them to send it to you.,"Gingoog City, Misamis Oriental",FALSE,Pasend sa assignment please,done
+P09,3,"Scenario 3: A friend invites you to go out to eat, but you have no money right now. Turn down the invitation.","Gingoog City, Misamis Oriental",FALSE,"Sunod nlng, la koy kwarta ron",done
+P09,4,Scenario 4: Ask your friend where they are right now and what they are doing.,"Gingoog City, Misamis Oriental",FALSE,"Yooo, gaunsa ka?",done
+P09,6,Scenario 6: Tell a family member or friend to take it easy and be careful on their trip home.,"Gingoog City, Misamis Oriental",FALSE,Amping bai,done
+P09,7,Scenario 7: Thank someone for doing you a huge favor earlier today.,"Gingoog City, Misamis Oriental",FALSE,Lamat bai,done
+P09,8,Scenario 8: You are complaining to a friend about how extremely hot the weather is today.,"Gingoog City, Misamis Oriental",FALSE,GGs grabe ka init,done
+P09,9,Scenario 9: Check in on a close friend you haven't spoken to in a few weeks just to see how they are doing.,"Gingoog City, Misamis Oriental",FALSE,"Yooo, musta naman?",done
+P09,10,Scenario 10: Tell your friend that you really like something they recently bought or posted online.,"Gingoog City, Misamis Oriental",FALSE,"Yooo, ayusa atong gipalit nimo oi",done
+P09,11,Scenario 11: Ask a friend if they want to play a video game or hang out online later tonight.,"Gingoog City, Misamis Oriental",FALSE,Ta g,done
+P09,12,Scenario 12: You forgot to do something important that your friend reminded you about. Send a quick apology.,"Gingoog City, Misamis Oriental",FALSE,Mb kalimot ko,done
+P09,13,Scenario 13: Tell someone that you are currently busy doing schoolwork or chores and will reply to them later.,"Gingoog City, Misamis Oriental",FALSE,Unya nlng busy pa ko,done
+P09,14,Scenario 14: Send a message expressing that you are feeling really hungry and asking if they want to buy food.,"Gingoog City, Misamis Oriental",FALSE,Ta kaon,done
+P09,15,"Scenario 15: Give a short, informal agreement/confirmation to a plan someone just suggested to you.","Gingoog City, Misamis Oriental",FALSE,G,done
+P10,1,Scenario 1: You are running late to meet a friend because of heavy traffic. Send them a message telling them you are on the way.,secret,FALSE,traffic kaayo bai hulata lang sa dira,done
+P10,2,Scenario 2: Ask a classmate if they have a copy of the assignment for your class and kindly ask them to send it to you.,secret,FALSE,boss mangayo kog answer,done
+P10,3,"Scenario 3: A friend invites you to go out to eat, but you have no money right now. Turn down the invitation.",secret,FALSE,sorry boss way kwarta,done
+P10,4,Scenario 4: Ask your friend where they are right now and what they are doing.,secret,FALSE,aha ka ron boss?,done
+P10,6,Scenario 6: Tell a family member or friend to take it easy and be careful on their trip home.,secret,FALSE,amping boss,done
+P10,7,Scenario 7: Thank someone for doing you a huge favor earlier today.,secret,FALSE,salamat kaayo bai librehan tika sunod,done
+P10,9,Scenario 9: Check in on a close friend you haven't spoken to in a few weeks just to see how they are doing.,secret,FALSE,oi musta na ka dira? buhi pa ka?,done
+P10,10,Scenario 10: Tell your friend that you really like something they recently bought or posted online.,secret,FALSE,lantawa guys unsa akong napalit,done
+P10,12,Scenario 12: You forgot to do something important that your friend reminded you about. Send a quick apology.,secret,FALSE,sorry kaayo bai nalimtan jud nako,done
+P10,13,Scenario 13: Tell someone that you are currently busy doing schoolwork or chores and will reply to them later.,secret,FALSE,sorry naa pa koy gihimo,done
+P10,14,Scenario 14: Send a message expressing that you are feeling really hungry and asking if they want to buy food.,secret,FALSE,gigutom ko bai palit tag pagkaon,done
+P10,15,"Scenario 15: Give a short, informal agreement/confirmation to a plan someone just suggested to you.",secret,FALSE,g,done
+P11,1,Scenario 1: You are running late to meet a friend because of heavy traffic. Send them a message telling them you are on the way.,Pagadian,FALSE,coming,done
+P11,2,Scenario 2: Ask a classmate if they have a copy of the assignment for your class and kindly ask them to send it to you.,Pagadian,FALSE,pa share,done
+P11,3,"Scenario 3: A friend invites you to go out to eat, but you have no money right now. Turn down the invitation.",Pagadian,FALSE,im broke,done
+P11,4,Scenario 4: Ask your friend where they are right now and what they are doing.,Pagadian,FALSE,where man ka ron,done
+P11,5,Scenario 5: You just found out some very surprising or exciting news. Express your reaction to a friend.,Pagadian,FALSE,OMG,done
+P11,6,Scenario 6: Tell a family member or friend to take it easy and be careful on their trip home.,Pagadian,FALSE,amping,done
+P11,7,Scenario 7: Thank someone for doing you a huge favor earlier today.,Pagadian,FALSE,thanks,done
+P11,8,Scenario 8: You are complaining to a friend about how extremely hot the weather is today.,Pagadian,FALSE,ahak inita,done
+P11,9,Scenario 9: Check in on a close friend you haven't spoken to in a few weeks just to see how they are doing.,Pagadian,FALSE,"musta naman ka diha, buhi paka",done
+P11,10,Scenario 10: Tell your friend that you really like something they recently bought or posted online.,Pagadian,FALSE,nays kaayo salamat,done
+P11,11,Scenario 11: Ask a friend if they want to play a video game or hang out online later tonight.,Pagadian,FALSE,tata dula ta onya,done
+P11,13,Scenario 13: Tell someone that you are currently busy doing schoolwork or chores and will reply to them later.,Pagadian,FALSE,busy pa onya nlg,done
+P11,14,Scenario 14: Send a message expressing that you are feeling really hungry and asking if they want to buy food.,Pagadian,FALSE,gutom man ngaon ta,done
+P11,15,"Scenario 15: Give a short, informal agreement/confirmation to a plan someone just suggested to you.",Pagadian,FALSE,gege payr,done
+P12,1,Scenario 1: You are running late to meet a friend because of heavy traffic. Send them a message telling them you are on the way.,Iligan City,FALSE,"otw na, traffic kaayo dari",done
+P12,2,Scenario 2: Ask a classmate if they have a copy of the assignment for your class and kindly ask them to send it to you.,Iligan City,FALSE,"naa kay copy sa assignment, pasend ko pls",done
+P12,3,"Scenario 3: A friend invites you to go out to eat, but you have no money right now. Turn down the invitation.",Iligan City,FALSE,"pass lng sa, wa koy wawarts",done
+P12,4,Scenario 4: Ask your friend where they are right now and what they are doing.,Iligan City,FALSE,aha ka krn?,done
+P12,5,Scenario 5: You just found out some very surprising or exciting news. Express your reaction to a friend.,Iligan City,FALSE,bai nakoy iingon saimo,done
+P12,6,Scenario 6: Tell a family member or friend to take it easy and be careful on their trip home.,Iligan City,FALSE,amping,done
+P12,7,Scenario 7: Thank someone for doing you a huge favor earlier today.,Iligan City,FALSE,lamat ato ganiha,done
+P12,8,Scenario 8: You are complaining to a friend about how extremely hot the weather is today.,Iligan City,FALSE,igang kaayo,done
+P12,9,Scenario 9: Check in on a close friend you haven't spoken to in a few weeks just to see how they are doing.,Iligan City,FALSE,bai musta na?,done
+P12,10,Scenario 10: Tell your friend that you really like something they recently bought or posted online.,Iligan City,FALSE,nahan ko sa imo gipost,done
+P12,11,Scenario 11: Ask a friend if they want to play a video game or hang out online later tonight.,Iligan City,FALSE,valo g,done
+P12,12,Scenario 12: You forgot to do something important that your friend reminded you about. Send a quick apology.,Iligan City,FALSE,"mb bai, wa nako nabuhat tung imo giingon",done
+P12,13,Scenario 13: Tell someone that you are currently busy doing schoolwork or chores and will reply to them later.,Iligan City,FALSE,chat rako unya,done
+P12,14,Scenario 14: Send a message expressing that you are feeling really hungry and asking if they want to buy food.,Iligan City,FALSE,"gutom na, palit tag makaon",done
+P12,15,"Scenario 15: Give a short, informal agreement/confirmation to a plan someone just suggested to you.",Iligan City,FALSE,arat g,done
+P13,1,Scenario 1: You are running late to meet a friend because of heavy traffic. Send them a message telling them you are on the way.,Iligan City,FALSE,going na,done
+P13,2,Scenario 2: Ask a classmate if they have a copy of the assignment for your class and kindly ask them to send it to you.,Iligan City,FALSE,naa kay copy sa ass.? pede pa send,done
+P13,3,"Scenario 3: A friend invites you to go out to eat, but you have no money right now. Turn down the invitation.",Iligan City,FALSE,"pass lang sa, la koy money",done
+P13,4,Scenario 4: Ask your friend where they are right now and what they are doing.,Iligan City,FALSE,aha mo guys? ga unsa mo?,done
+P13,5,Scenario 5: You just found out some very surprising or exciting news. Express your reaction to a friend.,Iligan City,FALSE,guyss nakoy chikaaaaa,done
+P13,6,Scenario 6: Tell a family member or friend to take it easy and be careful on their trip home.,Iligan City,FALSE,"ayo², amping ka pauli",done
+P13,7,Scenario 7: Thank someone for doing you a huge favor earlier today.,Iligan City,FALSE,thank you kaayooo kaganiha,done
+P13,8,Scenario 8: You are complaining to a friend about how extremely hot the weather is today.,Iligan City,FALSE,ahak hastang inita,done
+P13,9,Scenario 9: Check in on a close friend you haven't spoken to in a few weeks just to see how they are doing.,Iligan City,FALSE,"hii, musta naman ka?",done
+P13,10,Scenario 10: Tell your friend that you really like something they recently bought or posted online.,Iligan City,FALSE,ganahan kyko sa imo na buy,done
+P13,11,Scenario 11: Ask a friend if they want to play a video game or hang out online later tonight.,Iligan City,FALSE,dula ta guyss or watch ta movie,done
+P13,12,Scenario 12: You forgot to do something important that your friend reminded you about. Send a quick apology.,Iligan City,FALSE,hala sorry kaayoooo,done
+P13,13,Scenario 13: Tell someone that you are currently busy doing schoolwork or chores and will reply to them later.,Iligan City,FALSE,"wait sa naa pakoy gihimo, chat ko later",done
+P13,14,Scenario 14: Send a message expressing that you are feeling really hungry and asking if they want to buy food.,Iligan City,FALSE,"huhuhuuh gutom kaayo, nahan ka magbuy food?",done
+P13,15,"Scenario 15: Give a short, informal agreement/confirmation to a plan someone just suggested to you.",Iligan City,FALSE,sgesgee,done
+P14,1,Scenario 1: You are running late to meet a friend because of heavy traffic. Send them a message telling them you are on the way.,Misamis Occidental,FALSE,otw traffic kaayo,done
+P14,2,Scenario 2: Ask a classmate if they have a copy of the assignment for your class and kindly ask them to send it to you.,Misamis Occidental,FALSE,naa ka copy sa assignment te?,done
+P14,3,"Scenario 3: A friend invites you to go out to eat, but you have no money right now. Turn down the invitation.",Misamis Occidental,FALSE,zero jd ko ron bai,done
+P14,4,Scenario 4: Ask your friend where they are right now and what they are doing.,Misamis Occidental,FALSE,asa mo,done
+P14,5,Scenario 5: You just found out some very surprising or exciting news. Express your reaction to a friend.,Misamis Occidental,FALSE,NAA KOY CHIKA,done
+P14,6,Scenario 6: Tell a family member or friend to take it easy and be careful on their trip home.,Misamis Occidental,FALSE,amping mo pauli,done
+P14,7,Scenario 7: Thank someone for doing you a huge favor earlier today.,Misamis Occidental,FALSE,salamat kaayo,done
+P14,10,Scenario 10: Tell your friend that you really like something they recently bought or posted online.,Misamis Occidental,FALSE,chada kaayo te,done
+P14,11,Scenario 11: Ask a friend if they want to play a video game or hang out online later tonight.,Misamis Occidental,FALSE,duwa ta unya bai,done
+P14,12,Scenario 12: You forgot to do something important that your friend reminded you about. Send a quick apology.,Misamis Occidental,FALSE,sorry te kalimot ko,done
+P14,14,Scenario 14: Send a message expressing that you are feeling really hungry and asking if they want to buy food.,Misamis Occidental,FALSE,gutom much ngaon ta,done
+P15,1,Scenario 1: You are running late to meet a friend because of heavy traffic. Send them a message telling them you are on the way.,Misamis Occidental,FALSE,padung na hulat,done
+P15,2,Scenario 2: Ask a classmate if they have a copy of the assignment for your class and kindly ask them to send it to you.,Misamis Occidental,FALSE,te naa ka assignment pa send pls,done
+P15,3,"Scenario 3: A friend invites you to go out to eat, but you have no money right now. Turn down the invitation.",Misamis Occidental,FALSE,te la nko money huhu,done
+P15,4,Scenario 4: Ask your friend where they are right now and what they are doing.,Misamis Occidental,FALSE,asa ka,done
+P15,5,Scenario 5: You just found out some very surprising or exciting news. Express your reaction to a friend.,Misamis Occidental,FALSE,hala nohh,done
+P15,6,Scenario 6: Tell a family member or friend to take it easy and be careful on their trip home.,Misamis Occidental,FALSE,ampinggg,done
+P15,7,Scenario 7: Thank someone for doing you a huge favor earlier today.,Misamis Occidental,FALSE,thanks so muchhh,done
+P15,10,Scenario 10: Tell your friend that you really like something they recently bought or posted online.,Misamis Occidental,FALSE,pa send link,done
+P15,11,Scenario 11: Ask a friend if they want to play a video game or hang out online later tonight.,Misamis Occidental,FALSE,codm boi,done
+P15,12,Scenario 12: You forgot to do something important that your friend reminded you about. Send a quick apology.,Misamis Occidental,FALSE,hala te sensh nalimot oks,done
+P15,13,Scenario 13: Tell someone that you are currently busy doing schoolwork or chores and will reply to them later.,Misamis Occidental,FALSE,teh weyt lng,done
+P15,14,Scenario 14: Send a message expressing that you are feeling really hungry and asking if they want to buy food.,Misamis Occidental,FALSE,mana kag kaon?,done
+P15,15,"Scenario 15: Give a short, informal agreement/confirmation to a plan someone just suggested to you.",Misamis Occidental,FALSE,geww,done

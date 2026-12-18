@@ -1,0 +1,10 @@
+test,system,ERR,fixed_%,overcorrection_%,detect_P_%,detect_R_%,detect_F1_%,exact_match_%,shortcuts
+test_familiar,S0 no change,0.0,0.0,0.0,0.0,0.0,0.0,25.0,839
+test_familiar,S1 dictionary,0.918,97.616,0.378,94.463,99.642,96.984,93.5,839
+test_familiar,S2 ByT5,0.933,97.616,0.278,95.829,98.57,97.18,94.5,839
+test_heldout_f7,S0 no change,0.0,0.0,0.0,0.0,0.0,0.0,0.0,411
+test_heldout_f7,S1 dictionary,-0.061,0.0,0.49,0.0,0.0,0.0,0.0,411
+test_heldout_f7,S2 ByT5,-0.061,0.0,0.49,7.407,0.487,0.913,0.0,411
+test_heldout_f8,S0 no change,0.0,0.0,0.0,0.0,0.0,0.0,10.0,987
+test_heldout_f8,S1 dictionary,-0.033,0.0,0.25,0.0,0.0,0.0,9.8,987
+test_heldout_f8,S2 ByT5,-0.041,0.304,0.325,78.173,15.603,26.014,10.0,987

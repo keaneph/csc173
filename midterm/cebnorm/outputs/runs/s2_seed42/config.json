@@ -1,0 +1,19 @@
+{
+  "run": "outputs/runs/s2_seed42",
+  "model": "google/byt5-small",
+  "seed": 42,
+  "smoke_test": false,
+  "precision": "fp32",
+  "batch": 16,
+  "grad_accum": 1,
+  "lr": 0.001,
+  "optimizer": "adafactor (constant)",
+  "epochs": 3,
+  "max_len": 256,
+  "train_examples": 20000,
+  "dev_examples": 1000,
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.1",
+  "datasets": "4.8.5"
+}

@@ -1,0 +1,161 @@
+id,input,gold,S0 no change,S1 dictionary,S2 ByT5,"S2-nc ByT5, no context",S4 ByT5 + real dev
+real-0172,ta kaon,ta kaon,ta kaon,ta kaon,ta kaon,ta kaon,ta kaon
+real-0061,grabi ka init,grabi ka init,grabi ka init,grabi ka init,grabi ka init,grabi ka init,sigurabi ka init
+real-0011,murag nice lagi na nga suggestion,murag nice lagi na nga suggestion,murag nice lagi na nga suggestion,murag nice lagi na nga suggestion,murag nice lagi na nga suggestion,murag nice lagi na nga suggestion,murag nice lagi na nga suggestion
+real-0145,asa ka,asa ka,asa ka,asa ka,asa ka,asa ka,asa ka
+real-0161,"sory, wa ko money","sorry, wala ko money","sory, wa ko money","sory, wa ko money","sorry, wa ko money","sorry, wala wala wala wa ko money","sorry, wala ko money"
+real-0053,g ra ko bai,sige ra ko bai,g ra ko bai,sige ra ko bai,sige ra ko bai,g ra ko bai,sige ra ko bai
+real-0126,sunod nako bai. busog paman gd ko bai,sunod nako bai. busog paman gud ko bai,sunod nako bai. busog paman gd ko bai,sunod nako bai. busog paman gd ko bai,sunod nako bai. busog paman gud ko bai,sunod nako bai. busog paman gd ko bai,sunod nako bai. busog paman gad ko bai
+real-0107,"ahnaman ka, nsanaman imo ginabuhat","aha naman ka, unsa naman imo ginabuhat","ahnaman ka, nsanaman imo ginabuhat","ahnaman ka, nsanaman imo ginabuhat","ahnaman ka, unsanaman imo ginabuhat","ahinaman ka, hala ka, unsanaman imo ginabuhat","aha naman ka, unsanaman imo ginabuhat"
+real-0074,dula mo unya?,dula mo unya?,dula mo unya?,dula mo unya?,dula mo unya?,dula mo unya?,dula mo unya?
+real-0114,oy musta naman ka bai,oy kumusta naman ka bai,oy musta naman ka bai,oy kumusta naman ka bai,oy musta naman ka bai,oy kumusta naman ka bai,oy kumusta naman ka bai
+real-0106,lantawa guys unsa akong napalit,lantawa guys unsa akong napalit,lantawa guys unsa akong napalit,lantawa guys unsa akong napalit,lantawa guys unsa akong napalit,lantawa guys unsa akong napalit,lantawa guys unsa akong napalit
+real-0096,ah ka ron? gaunsa ka?,ah ka karon? gaunsa ka?,ah ka ron? gaunsa ka?,ah ka karon? gaunsa ka?,aha ka ron? gaunsa ka?,ah ka karon? gaunsa ka?,aha ka karon? gaunsa ka?
+real-0104,naa koy chika,naa koy chika,naa koy chika,naa koy chika,naa koy chika,naa koy chika,naa koy chika
+real-0146,pasend sa assignment please,pasend sa assignment please,pasend sa assignment please,pasend sa assignment please,pasend sa assignment please,pasend sa assignment please,pasend sa assignment please
+real-0044,"naa pako gibuhat sa haws, chat ko nimo later","naa pako gibuhat sa house, chat ko nimo later","naa pako gibuhat sa haws, chat ko nimo later","naa pako gibuhat sa haws, chat ko nimo later","naa pako gibuhat sa haws, chat ko nimo later","naa pako gibuhat sa haws, haws, haws, haws, chat ko nimo later","naa pako gibuhat sa haws, chat ko nimo later"
+real-0001,amping pauli,amping pauli,amping pauli,amping pauli,amping pauli,amping pauli,amping pauli
+real-0162,ah giahak mb nakalimot jd ko sa imo gi ingon bai,ah giahak my bad nakalimot jud ko sa imo gi ingon bai,ah giahak mb nakalimot jd ko sa imo gi ingon bai,ah giahak mb nakalimot jud ko sa imo gi ingon bai,ah giahak mb nakalimot jud ko sa imo gi ingon bai,ah giahak mb nakalimot jud ko sa imo gi ingon bai,ah giahak mb nakalimot jud ko sa imo gi ingon bai
+real-0193,yoooo awa gani,yo tanawa gani,yoooo awa gani,yoooo awa gani,you awa gani,you ala hawa gani,yo awa gani
+real-0017,"musta naman ka diha, buhi paka","kumusta naman ka diha, buhi paka","musta naman ka diha, buhi paka","kumusta naman ka diha, buhi paka","kumusta naman ka diha, buhi paka","kumusta naman ka diha, buhi paka","kumusta naman ka diha, buhi paka"
+real-0081,codm boi,codm boi,codm boi,codm boi,codm boi,codm boi,codm boi
+real-0103,"bai, k raka? nsa nmn ka dira","bai, okay raka? unsa naman ka dira","bai, k raka? nsa nmn ka dira","bai, okay raka? unsa nmn ka dira","bai, kay raka? unsa nman ka dira","bai, ka raka? unsa niman ka dira","bai, kay raka? unsa niman ka dira"
+real-0039,naa kay pic atong assignment ganina? papasa bi,naa kay picture atong assignment ganina? papasa bi,naa kay pic atong assignment ganina? papasa bi,naa kay picture atong assignment ganina? papasa bi,naa kay picture atong assignment ganina? papasa bi,naa kay picture atong assignment ganina? papasa bi,naa kay picture atong assignment ganina? papasa bi
+real-0157,dula ta bai,dula ta bai,dula ta bai,dula ta bai,dula ta bai,dula ta bai,dula ta bai
+real-0177,unya nlng busy pa ko,unya nalang busy pa ko,unya nlng busy pa ko,unya nlng busy pa ko,unya nlang busy pa ko,unya nlang busy pa ko,unya nalang busy pa ko
+real-0136,igang kaayo,igang kaayo,igang kaayo,igang kaayo,igang kaayo,igang kaayo,igang kaayo
+real-0079,"gutom man, papalit ko pagkaon bi","gutom man, papalit ko pagkaon bi","gutom man, papalit ko pagkaon bi","gutom man, papalit ko pagkaon bi","gutom man, papalit ko pagkaon bi","gutom man, man, man, man, man, papalit ko pagkaon bi","gutom man, papalit ko pagkaon bi"
+real-0116,nahan ko sa imo gipost,ganahan ko sa imo gipost,nahan ko sa imo gipost,ganahan ko sa imo gipost,ganahan ko sa imo gipost,ganahan ko sa imo gipost,ganahan ko sa imo gipost
+real-0020,boss mangayo kog answer,boss mangayo kog answer,boss mangayo kog answer,boss mangayo kog answer,boss mangayo kog answer,boss mangayo kog answer,boss mangayo kog answer
+real-0015,pass lang sa wa pa wawarts,pass lang sa wala pa wawarts,pass lang sa wa pa wawarts,pass lang sa wa pa wawarts,pass lang sa wa pa wawarts,pass hala ng sa wala wala wala wa pa wala wawarts,pass lang sa wala pa wawarts
+real-0178,ay sige kana nice na,ay sige kana nice na,ay sige kana nice na,ay sige kana nice na,ay sige kana nice na,ay sige kana nice na,ay sige kana nice na
+real-0147,"mb bai, wa nako nabuhat tung imo giingon","my bad bai, wala nako nabuhat katong imo giingon","mb bai, wa nako nabuhat tung imo giingon","mb bai, wa nako nabuhat tung imo giingon","amb bai, wa nako nabuhat tung imo giingon","mb bai, wala wala wala wa nako nabuhat tung imo giingon","amb bai, wala nako nabuhat tung imo giingon"
+real-0180,amping bai,amping bai,amping bai,amping bai,amping bai,amping bai,amping bai
+real-0066,padung nako,padulong nako,padung nako,padung nako,padung nako,padung nako,padung nako
+real-0085,thanks man,thanks man,thanks man,thanks man,thanks man,thanks man,thanks man
+real-0166,busy pa ko rn chat ra ko taod taod,busy pa ko right now chat ra ko taod taod,busy pa ko rn chat ra ko taod taod,busy pa ko right now chat ra ko taod taod,busy pa ko ran chat ra ko taod taod,busy pa ko right chat ra ko taod taod,busy pa ko right ra ko taod taod
+real-0047,te la nko money huhu,te wala nako money huhu,te la nko money huhu,te wala nako money huhu,te la nako money huhu,te wala nako money huhu,te wala nako money huhu
+real-0105,omg bai naa koy chika bai,oh my god bai naa koy chika bai,omg bai naa koy chika bai,omg bai naa koy chika bai,omg bai naa koy chika bai,omg bai naa koy chika bai,omg bai naa koy chika bai
+real-0080,gutom man ngaon ta,gutom man mangaon ta,gutom man ngaon ta,gutom man ngaon ta,gutom man ngaon ta,gutom man ngaon ta,gutom man ngaon ta
+real-0055,duwa ta unya bai,duwa ta unya bai,duwa ta unya bai,duwa ta unya bai,duwa ta unya bai,duwa ta unya bai,duwa ta unya bai
+real-0197,pass lng sa way wawarts,pass lang sa walay wawarts,pass lng sa way wawarts,pass lang sa way wawarts,pass lang sa way wawarts,pass lang sa wala way wala wawarts,pass lang sa way wawarts
+real-0086,aha ka karon?,aha ka karon?,aha ka karon?,aha ka karon?,aha ka karon?,aha ka karon?,aha ka karon?
+real-0119,naa koi tea baiiiiiii,naa koy tea bai,naa koi tea baiiiiiii,naa koi tea baiiiiiii,naa koi tea baiii,naa koi tea baiii,naa koy tea bai
+real-0110,valo g,valo sige,valo g,valo sige,valo g,valo g,valo sige
+real-0134,"grabe gutom na kaayo, kaon ta","grabe gutom na kaayo, kaon ta","grabe gutom na kaayo, kaon ta","grabe gutom na kaayo, kaon ta","grabe gutom na kaayo, kaon ta","grabe gutom na kaayo, kaon ta","sige gutom na kaayo, kaon ta"
+real-0143,te naa ka assignment pa send pls,te naa ka assignment pa send please,te naa ka assignment pa send pls,te naa ka assignment pa send please,te naa ka assignment pa send please,te naa ka assignment pa send please,te naa ka assignment pa send please
+real-0034,going na,going na,going na,going na,going na,going na,going na
+real-0019,coming,coming,coming,coming,coming,coming,coming
+real-0141,bai musta na?,bai kumusta na?,bai musta na?,bai kumusta na?,bai kusta na?,bai kumusta na?,bai kumusta na?
+real-0124,amping mo pauli,amping mo pauli,amping mo pauli,amping mo pauli,amping mo pauli,amping mo pauli,amping mo pauli
+real-0176,"bai, naa kay kopya sa assignment?","bai, naa kay kopya sa assignment?","bai, naa kay kopya sa assignment?","bai, naa kay kopya sa assignment?","bai, naa kay kopya sa assignment?","bai, naa kay kopya sa assignment?","bai, naa kay kopya sa assignment?"
+real-0064,yoo nays lagi na imo gipalit,yo nice lagi na imo gipalit,yoo nays lagi na imo gipalit,yoo nays lagi na imo gipalit,ayou nays lagi na imo gipalit,ayou nays lagi na imo gipalit,yo nays lagi na imo gipalit
+real-0084,ay shet sorry bai nakalimot jud ko. buhaton ra ko to taud2,ay shet sorry bai nakalimot jud ko. buhaton ra ko to taod-taod,ay shet sorry bai nakalimot jud ko. buhaton ra ko to taud2,ay shet sorry bai nakalimot jud ko. buhaton ra ko to taud2,ay shet sorry bai nakalimot jud ko. buhaton ra ko to taud2,ay shet sorry bai nakalimot jud ko. buhaton ra ko to taud2,ay shet sorry bai nakalimot jud ko. buhaton ra ko to taud!
+real-0149,naa ka copy sa assignment? pasend ko pls,naa ka copy sa assignment? pasend ko please,naa ka copy sa assignment? pasend ko pls,naa ka copy sa assignment? pasend ko please,naa ka copy sa assignment? pasend ko please,naa ka copy sa assignment? pasend ko please,naa ka copy sa assignment? pasend ko please
+real-0101,"sry wait, napako gbuhat. reply rako later","sorry wait, naa pa ko gibuhat. reply rako later","sry wait, napako gbuhat. reply rako later","sorry wait, napako gbuhat. reply rako later","sry wait, napako gbuhat. reply rako later","sry wala nit, napako gbuhat. reply rako later","sarry wait, napako gbuhat. reply rako later"
+real-0156,"pass lang sa ko, wa pa koy wawarts","pass lang sa ko, wala pa koy wawarts","pass lang sa ko, wa pa koy wawarts","pass lang sa ko, wa pa koy wawarts","pass lang sa ko, wa pa koy wawarts","pass hala ng sa ko, wala wala wala wa pa koy wala wawarts","pass lang sa ko, wala pa koy wawarts"
+real-0073,salamat kaayo bai librehan tika sunod,salamat kaayo bai librehan tika sunod,salamat kaayo bai librehan tika sunod,salamat kaayo bai librehan tika sunod,salamat kaayo bai librehan tika sunod,salamat kaayo bai librehan tika sunod,salamat kaayo bai librehan tika sunod
+real-0028,grabi ka init bai lamia maligog dagat,grabi ka init bai lamia maligog dagat,grabi ka init bai lamia maligog dagat,grabi ka init bai lamia maligog dagat,grabi ka init bai lamia maligog dagat,grabi ka init bai lamia maligog dagat,sige ka init bai lamia maligog dagat
+real-0185,ganahan lagi ko ana,ganahan lagi ko ana,ganahan lagi ko ana,ganahan lagi ko ana,ganahan lagi ko ana,ganahan lagi ko ana,ganahan lagi ko ana
+real-0113,init kayo baiiii,init kaayo bai,init kayo baiiii,init kayo baiiii,init kayo baiii,init kayo baiii,init kayo bai
+real-0052,hala te sensh nalimot oks,hala te pasensya nalimot okay,hala te sensh nalimot oks,hala te sensh nalimot okay,hala te sensh nalimot okay,hala te sensh nalimot okay,hala te sensh nalimot okay
+real-0175,"asa naka, nsa imo gbuhat","asa naka, unsa imo gibuhat","asa naka, nsa imo gbuhat","asa naka, unsa imo gbuhat","asa naka, unsa imo gbuhat","asa naka, unsa imo gbuhat","asa naka, unsa imo gbuhat"
+real-0005,ay sig pagsinamok bai busy kay ko,ay sige og pagsinamok bai busy kaayo ko,ay sig pagsinamok bai busy kay ko,ay sig pagsinamok bai busy kay ko,ay sig pagsinamok bai busy kay ko,ay sig pagsinamok bai busy kay ko,ay sig pagsinamok bai busy kay ko
+real-0030,"otw na, traffic kaayo dari","on the way na, traffic kaayo dari","otw na, traffic kaayo dari","otw na, traffic kaayo dari","otw na, traffic kaayo dari","otw na, traffic kaayo dari","on na, traffic kaayo dari"
+real-0184,laro unya oh?,laro unya oh?,laro unya oh?,laro unya oh?,laro unya oh?,laro unya oh?,haro unya oh?
+real-0100,asa mo,asa mo,asa mo,asa mo,asa mo,asa mo,asa mo
+real-0099,zero jd ko ron bai,zero jud ko karon bai,zero jd ko ron bai,zero jud ko karon bai,zero jud ko ron bai,zero jud ko karon bai,zero jud ko karon bai
+real-0132,im broke,im broke,im broke,im broke,im broke,im broke,im broke
+real-0125,aha ka bai? gaunsa ka?,aha ka bai? gaunsa ka?,aha ka bai? gaunsa ka?,aha ka bai? gaunsa ka?,aha ka bai? gaunsa ka?,aha ka bai? gaunsa ka?,aha ka bai? gaunsa ka?
+real-0199,"hello, naa ka copy sa assignment? pede mangayo if ever","hello, naa ka copy sa assignment? pwede mangayo if ever","hello, naa ka copy sa assignment? pede mangayo if ever","hello, naa ka copy sa assignment? pede mangayo if ever","hello, naa ka copy sa assignment? pede mangayo if ever","hello, naa ka copy sa assignment? pede mangayo if ever","hello, naa ka copy sa assignment? pede mangayo if ever"
+real-0135,"padung nako, traffic kaayo","padulong nako, traffic kaayo","padung nako, traffic kaayo","padung nako, traffic kaayo","padung nako, traffic kaayo","padung nako, traffic kaayo","padung nako, traffic kaayo"
+real-0179,lamat kaayo ganiha bai,salamat kaayo ganiha bai,lamat kaayo ganiha bai,salamat kaayo ganiha bai,salamat kaayo ganiha bai,hala mat kaayo ganiha bai,salamat kaayo ganiha bai
+real-0121,ggs grabe ka init,good game grabe ka init,ggs grabe ka init,ggs grabe ka init,ges grabe ka init,ganahan grabe ka init,sige grabe ka init
+real-0035,salamat kaayu sa imo tabang bai,salamat kaayo sa imo tabang bai,salamat kaayu sa imo tabang bai,salamat kaayu sa imo tabang bai,salamat kaayu sa imo tabang bai,salamat kaayo sa imo tabang bai,salamat kaayu sa imo tabang bai
+real-0049,hiiii wait lang nag assignment pako. unya rako reply,hi wait lang nag assignment pako. unya rako reply,hiiii wait lang nag assignment pako. unya rako reply,hiiii wait lang nag assignment pako. unya rako reply,hiii wait lang nag assignment pako. unya rako reply,hiii wala wait hala ng nag assignment pako. unya rako reply,hi wait lang nag assignment pako. unya rako reply
+real-0170,g,sige,g,sige,g,g,sige
+real-0139,aha mo guys? ga unsa mo?,aha mo guys? ga unsa mo?,aha mo guys? ga unsa mo?,aha mo guys? ga unsa mo?,aha mo guys? ga unsa mo?,aha mo guys? ga unsa mo?,aha mo guys? ga unsa mo?
+real-0150,"sorry kaayo bai, nka limot ko, mb","sorry kaayo bai, naka limot ko, my bad","sorry kaayo bai, nka limot ko, mb","sorry kaayo bai, nka limot ko, mb","sorry kaayo bai, naka limot ko, mb","sorry kaayo bai, naka limot ko, mb","sorry kaayo bai, naka limot ko, mb"
+real-0133,padung na hulat,padulong na hulat,padung na hulat,padung na hulat,padung na hulat,padung na hulat,padung na hulat
+real-0128,sorry te kalimot ko,sorry te kalimot ko,sorry te kalimot ko,sorry te kalimot ko,sorry te kalimot ko,sorry te kalimot ko,sorry te kalimot ko
+real-0022,amping mo!!,amping mo!!,amping mo!!,amping mo!!,amping mo!!,amping mo!!,amping mo!
+real-0082,gutom nmn ta kaon ta bai samann,gutom naman ta kaon ta bai unsa man,gutom nmn ta kaon ta bai samann,gutom nmn ta kaon ta bai samann,gutom nimo ta kaon ta bai samann,gutom niman ta kaon ta bai samann,gutom niman ta kaon ta bai samann
+real-0078,naa naka boi? ahak traffic pa kayo diris tambo.,naa naka boi? ahak traffic pa kaayo diris tambo.,naa naka boi? ahak traffic pa kayo diris tambo.,naa naka boi? ahak traffic pa kayo diris tambo.,naa naka boi? ahak traffic pa kayo diris tambo.,naa naka boi? ahak traffic pa kayo diris tambo.,naa naka boi? ahak traffic pa kayo diris tambo.
+real-0010,ta g dula ta unya bai,ta sige dula ta unya bai,ta g dula ta unya bai,ta sige dula ta unya bai,ta sige dula ta unya bai,ta g dula ta unya bai,ta sige dula ta unya bai
+real-0083,nakalimot ko bai sorry kaayuuuu,nakalimot ko bai sorry kaayo,nakalimot ko bai sorry kaayuuuu,nakalimot ko bai sorry kaayuuuu,nakalimot ko bai sorry kaayuuu,nakalimot ko bai sorry kaayu,nakalimot ko bai sorry kaayo
+real-0165,amping dol hinay hinay lang,amping dol hinay hinay lang,amping dol hinay hinay lang,amping dol hinay hinay lang,amping dol hinay hinay lang,amping dol hinay hinay hala ng,amping dol hinay hinay lang
+real-0120,gutom much ngaon ta,gutom much mangaon ta,gutom much ngaon ta,gutom much ngaon ta,gutom much ngaon ta,gutom much ngaon ta,gutom much ngaon ta
+real-0090,ah astang inita pd,ah hastang inita pud,ah astang inita pd,ah astang inita pud,ah astang inita pud,ah astang inita pud,aha astang inita pud
+real-0069,alimuota sa kainit ron oy,alimuota sa kainit karon oy,alimuota sa kainit ron oy,alimuota sa kainit karon oy,alimuota sa kainit karon oy,alimuota sa kainit karon oy,alimuota sa kainit karon oy
+real-0054,sorry naa pa koy gihimo,sorry naa pa koy gihimo,sorry naa pa koy gihimo,sorry naa pa koy gihimo,sorry naa pa koy gihimo,sorry naa pa koy gihimo,sorry naa pa koy gihimo
+real-0091,"la pa koy kwarta mn, bawi rko","wala pa koy kwarta man, bawi rako","la pa koy kwarta mn, bawi rko","wala pa koy kwarta man, bawi rko","wala pa koy kwarta man, bawi rko","wala pa koy kwarta man, man, man, man, man, man, man, man, ma bawi rko","wala pa koy kwarta man, bawi rako"
+real-0095,"gutom na, palit tag makaon","gutom na, palit tag makaon","gutom na, palit tag makaon","gutom na, palit tag makaon","gutom na, palit tag makaon","gutom na, palit tag makaon","gutom na, palit tag makaon"
+real-0042,geww,go,geww,geww,geww,geww,sige
+real-0094,aha ka krn?,aha ka karon?,aha ka krn?,aha ka karon?,aha ka karon?,aha ka karon?,aha ka karon?
+real-0117,"hii, musta naman ka?","hi, kumusta naman ka?","hii, musta naman ka?","hii, kumusta naman ka?","hii, kumusta naman ka?","hii, kumusta naman ka?","hii, kumusta naman ka?"
+real-0200,chat rako unya,chat rako unya,chat rako unya,chat rako unya,chat rako unya,chat rako unya,sihat rako unya
+real-0158,bai nakoy iingon saimo,bai naa koy iingon saimo,bai nakoy iingon saimo,bai nakoy iingon saimo,bai nakoy iingon saimo,bai nakoy iingon saimo,bai nakoy iingon saimo
+real-0026,ahak inita,ahak inita,ahak inita,ahak inita,aha k inita,ahak inita,ahak inita
+real-0181,oy pasensya kaayo nakalimot ko sa imo gipabuhat,oy pasensya kaayo nakalimot ko sa imo gipabuhat,oy pasensya kaayo nakalimot ko sa imo gipabuhat,oy pasensya kaayo nakalimot ko sa imo gipabuhat,oy pasensya kaayo nakalimot ko sa imo gipabuhat,oy pasensya kaayo nakalimot ko sa imo gipabuhat,oy pasensya kaayo nakalimot ko sa imo gipabuhat
+real-0148,"k rako ani, ayos mn","okay rako ani, ayos man","k rako ani, ayos mn","okay rako ani, ayos man","ka rako ani, ayos man","ka rako ani, ayos man","sige rako ani, ayos man"
+real-0075,guyss nakoy chikaaaaa,guys naa koy chika,guyss nakoy chikaaaaa,guyss nakoy chikaaaaa,guyss nakoy chikaayoa,guyss nakoy chikaayo!,guyse nakoy chika
+real-0059,nice lagi tong gisuot nimo sa imong story boi ay,nice lagi tong gisuot nimo sa imong story boi ay,nice lagi tong gisuot nimo sa imong story boi ay,nice lagi tong gisuot nimo sa imong story boi ay,nice lagi tong gisuot nimo sa imong story boi ay,nice lagi tong gisuot nimo sa imong story boi ay,nice lagi tong gisuot nimo sa imong story boi ay
+real-0153,oi musta na ka dira? buhi pa ka?,oi kumusta na ka dira? buhi pa ka?,oi musta na ka dira? buhi pa ka?,oi kumusta na ka dira? buhi pa ka?,oi musta na ka dira? buhi pa ka?,oi kumusta na ka dira? buhi pa ka?,oi musta na ka dira? buhi pa ka?
+real-0018,gutom mn palit ka pagkaon?,gutom man palit ka pagkaon?,gutom mn palit ka pagkaon?,gutom man palit ka pagkaon?,gutom man palit ka pagkaon?,gutom man palit ka pagkaon?,gutom man palit ka pagkaon?
+real-0050,grabe abg init karon mamaak,grabe ang init karon mamaak,grabe abg init karon mamaak,grabe abg init karon mamaak,grabe abg init karon mamaak,grabe abg init karon mamaak,sige about init karon mamaak
+real-0093,pa send link,pa send link,pa send link,pa send link,pa send link,pa send link,pa send link
+real-0076,thanks so muchhh,thanks so much,thanks so muchhh,thanks so muchhh,thanks so muchhh,thanks so muchhh,thanks so muchhh
+real-0142,"oyyy, kumusta man kaaa baii??","oy, kumusta man ka bai??","oyyy, kumusta man kaaa baii??","oyyy, kumusta man kaaa baii??","oyyy, kumusta man kaayo baii?","oyyy, kumusta man kaayo baii?","oyy, kumusta man kaayo baii?"
+real-0021,halo musta,hello kumusta,halo musta,halo kumusta,halo musta,halo kumusta,halo kumusta
+real-0097,"padulong nako bai, traffic kayo","padulong nako bai, traffic kaayo","padulong nako bai, traffic kayo","padulong nako bai, traffic kayo","padulong nako bai, traffic kayo","padulong nako bai, traffic kayo","padulong nako bai, traffic kayo"
+real-0032,g,sige,g,sige,g,g,sige
+real-0138,sorry boss way kwarta,sorry boss walay kwarta,sorry boss way kwarta,sorry boss way kwarta,sorry boss way kwarta,sorry boss wala way kwarta,sorry boss way kwarta
+real-0118,"sorry kaayo basin ma late ko, hapit nko","sorry kaayo basin ma late ko, hapit nako","sorry kaayo basin ma late ko, hapit nko","sorry kaayo basin ma late ko, hapit nako","sorry kaayo basin ma late ko, hapit nako","sorry kaayo basin ma late ko, hapit nako","sorry kaayo basin ma late ko, hapit nako"
+real-0012,aha ka ron boss?,aha ka karon boss?,aha ka ron boss?,aha ka karon boss?,aha ka ron boss?,aha ka karon boss?,aha ka karon boss?
+real-0068,amping boss,amping boss,amping boss,amping boss,amping boss,amping boss,amping boss
+real-0089,gege payr,sige fire,gege payr,gege payr,gege payr,gege payr,sige payr
+real-0092,amping pauli,amping pauli,amping pauli,amping pauli,amping pauli,amping pauli,amping pauli
+real-0025,aha ug ga unsa man ka?,aha ug ga unsa man ka?,aha ug ga unsa man ka?,aha ug ga unsa man ka?,aha ug ga unsa man ka?,aha ug ga unsa man ka?,aha ug ga unsa man ka?
+real-0098,"huhuhuuh gutom kaayo, nahan ka magbuy food?","huhuhuuh gutom kaayo, ganahan ka magbuy food?","huhuhuuh gutom kaayo, nahan ka magbuy food?","huhuhuuh gutom kaayo, ganahan ka magbuy food?","huhuhuuh gutom kaayo, ganahan ka magbuy food?","huhuhuuh gutom kaayo, ganahan ka magbuy food?","huhuhuuh gutom kaayo, ganahan ka magbuy food?"
+real-0183,dula ta unya bi saman,dula ta unya bi unsa man,dula ta unya bi saman,dula ta unya bi unsa man,dula ta unya bi saman,dula ta unya bi saman,dula ta unya bi saman
+real-0191,lamat ato ganiha,salamat ato ganiha,lamat ato ganiha,salamat ato ganiha,salamat ato ganiha,hala mat ato ganiha,salamat ato ganiha
+real-0087,dula ta guyss or watch ta movie,dula ta guys or watch ta movie,dula ta guyss or watch ta movie,dula ta guyss or watch ta movie,dula ta guyss or watch ta movie,dula ta guyss or watch ta movie,dula ta guyss or watch ta movie
+real-0182,teh weyt lng,teh wait lang,teh weyt lng,teh weyt lang,teh weyt lang,teh wheyt lang,teh weyt lang
+real-0040,lamat kaayo ganina bai,salamat kaayo ganina bai,lamat kaayo ganina bai,salamat kaayo ganina bai,salamat kaayo ganina bai,hala mat kaayo ganina bai,salamat kaayo ganina bai
+real-0169,ta g,ta sige,ta g,ta sige,ta g,ta g,ta sige
+real-0088,bai padung nako.,bai padulong nako.,bai padung nako.,bai padung nako.,bai padung nako.,bai padung nako.,bai padung nako.
+real-0186,oy kamusta naman ka,oy kamusta naman ka,oy kamusta naman ka,oy kamusta naman ka,oy kamusta naman ka,oy kamusta naman ka,oy kamusta naman ka
+real-0041,oy musta man ka dugay dugay nata wa kasturya,oy kumusta man ka dugay dugay nata wala kasturya,oy musta man ka dugay dugay nata wa kasturya,oy kumusta man ka dugay dugay nata wa kasturya,oy musta man ka dugay dugay nata wa kasturya,oy kumusta man ka dugay dugay nata wala wala wala wa kasturya,oy kumusta man ka dugay dugay nata wa kasturya
+real-0002,libre ka unya gabii? dula ta,libre ka unya gabii? dula ta,libre ka unya gabii? dula ta,libre ka unya gabii? dula ta,libre ka unya gabii? dula ta,libre ka unya gabii? dula ta,libre ka unya gabii? dula ta
+real-0072,bai madugay guro ko kay traffic kaayo,bai madugay guro ko kay traffic kaayo,bai madugay guro ko kay traffic kaayo,bai madugay guro ko kay traffic kaayo,bai madugay guro ko kay traffic kaayo,bai madugay guro ko kay traffic kaayo,bai madugay guro ko kay traffic kaayo
+real-0151,hellooo! thank you kaayo ganina ay huhu,hello! thank you kaayo ganina ay huhu,hellooo! thank you kaayo ganina ay huhu,hellooo! thank you kaayo ganina ay huhu,helloo! thank you kaayo ganina ay huhu,helloo! thank you kaayo ganina ay huhu,hello! thank you kaayo ganina ay huhu
+real-0115,chuya ana oy aha ka kapalit ana,chuya ana oy aha ka kapalit ana,chuya ana oy aha ka kapalit ana,chuya ana oy aha ka kapalit ana,chuya ana oy aha ka kapalit ana,chuya ana oy aha ka kapalit ana,chuya ana oy aha ka kapalit ana
+real-0057,amping,amping,amping,amping,amping,amping,amping
+real-0108,hala sorry kaayoooo,hala sorry kaayo,hala sorry kaayoooo,hala sorry kaayo,hala sorry kaayo,hala sorry kaayo,hala sorry kaayo
+real-0192,salamat kaayo,salamat kaayo,salamat kaayo,salamat kaayo,salamat kaayo,salamat kaayo,salamat kaayo
+real-0167,omg,oh my god,omg,omg,omg,omg,ome
+real-0051,busy pako oy,busy pako oy,busy pako oy,busy pako oy,busy pako oy,busy pako oy,busy pako oy
+real-0144,bai naa kay kopya sa assignment? pa send ko bi wala ra ba ko ka kopya da,bai naa kay kopya sa assignment? pa send ko bi wala ra ba ko ka kopya da,bai naa kay kopya sa assignment? pa send ko bi wala ra ba ko ka kopya da,bai naa kay kopya sa assignment? pa send ko bi wala ra ba ko ka kopya da,bai naa kay kopya sa assignment? pa send ko bi wala ra ba ko ka kopya da,bai naa kay kopya sa assignment? pa send ko bi wala ra ba ko ka kopya da,bai naa kay kopya sa assignment? pa send ko bi wala ra ba ko ka kopya da
+real-0198,pa share,pa share,pa share,pa share,pa share,pa share,pa share
+real-0155,ganahan kyko sa imo na buy,ganahan kaayo ko sa imo na buy,ganahan kyko sa imo na buy,ganahan kyko sa imo na buy,ganahan kayako sa imo na buy,ganahan kayako sa imo na buy,ganahan kay
+real-0130,"naa kay copy sa assignment, pasend ko pls","naa kay copy sa assignment, pasend ko please","naa kay copy sa assignment, pasend ko pls","naa kay copy sa assignment, pasend ko please","naa kay copy sa assignment, pasend ko please","naa kay copy sa assignment, pasend ko please","naa kay copy sa assignment, pasend ko please"
+real-0060,naa koi reco nimo baiii ganahan kayko ani,naa koy recommendation nimo bai ganahan kaayo ko ani,naa koi reco nimo baiii ganahan kayko ani,naa koi reco nimo baiii ganahan kayko ani,naa koi reco nimo baii ganahan kayko ani,naa koi reco nimo baiii ganahan kayko ani,naa koi reco nimo baii ganahan kayko ani
+real-0056,booiii dula ta unya ta? or kundi laag nalang ta hahahahahha,boi dula ta unya ta? or kundi laag nalang ta hahahahahha,booiii dula ta unya ta? or kundi laag nalang ta hahahahahha,booiii dula ta unya ta? or kundi laag nalang ta hahahahahha,boo dula ta unya ta? or kundi laag nalang ta hahahahahha,boo booiii dula ta unya ta? or kundi laag nalang ta hahahahahha,bo dula ta unya ta? or kundi laag nalang ta hahahahahha
+real-0024,bai mrag hilom lagi kay ka. okay ra ka bai?,bai murag hilom lagi kaayo ka. okay ra ka bai?,bai mrag hilom lagi kay ka. okay ra ka bai?,bai murag hilom lagi kay ka. okay ra ka bai?,bai murag hilom lagi kay ka. okay ra ka bai?,bai murag hilom lagi kay ka. okay ra ka bai?,bai murag hilom lagi kay ka. okay ra ka bai?
+real-0008,gutoma oi palit tag makaon ta?,gutoma oi palit tag makaon ta?,gutoma oi palit tag makaon ta?,gutoma oi palit tag makaon ta?,gutoma oi palit tag makaon ta?,gutoma oi palit tag makaon ta?,gutoma oi palit tag makaon ta?
+real-0009,"pass lang sa, la koy money","pass lang sa, wala koy money","pass lang sa, la koy money","pass lang sa, wala koy money","pass lang sa, wala koy money","pass hala ng sa, wala koy money","pass lang sa, wala koy money"
+real-0109,lamat bai,salamat bai,lamat bai,salamat bai,salamat bai,hala mat bai,salamat bai
+real-0152,ampinggg,amping,ampinggg,ampinggg,ampinggg,ampinggg,ampingga
+real-0023,ah giahak ka init pud karon oi,ah giahak ka init pud karon oi,ah giahak ka init pud karon oi,ah giahak ka init pud karon oi,ah giahak ka init pud karon oi,ah giahak ka init pud karon oi,aha giahak ka init pud karon oi
+real-0140,bai sorry kalimot jud ko,bai sorry kalimot jud ko,bai sorry kalimot jud ko,bai sorry kalimot jud ko,bai sorry kalimot jud ko,bai sorry kalimot jud ko,bai sorry kalimot jud ko
+real-0174,padung nako pero murag ma late ko kay traffic ayo,padulong nako pero murag ma late ko kay traffic kaayo,padung nako pero murag ma late ko kay traffic ayo,padung nako pero murag ma late ko kay traffic ayo,padung nako pero murag ma late ko kay traffic ayo,padung nako pero murag ma late ko kay traffic ayo,padung nako pero murag ma late ko kay traffic ayo
+real-0027,"yooo, musta naman?","yo, kumusta naman?","yooo, musta naman?","yooo, kumusta naman?","you, kumusta naman?","you, kumusta naman?","yo, kumusta naman?"
+real-0189,boi aha ka? nakay gibuhat?,boi aha ka? naa kay gibuhat?,boi aha ka? nakay gibuhat?,boi aha ka? nakay gibuhat?,boi aha ka? nakay gibuhat?,boi aha ka? nakay gibuhat?,boi aha ka? nakay gibuhat?
+real-0036,g nako baiii,sige nako bai,g nako baiii,sige nako baiii,sige nako baii,g nako baiii,sige nako bai
+real-0058,"nya npud ko, napakoy gibuhat","unya napud ko, naa pa koy gibuhat","nya npud ko, napakoy gibuhat","niya npud ko, napakoy gibuhat","unya npud ko, napakoy gibuhat","niya npud ko, napakoy gibuhat","unya npud ko, napakoy gibuhat"
+real-0063,mb kalimot ko,my bad kalimot ko,mb kalimot ko,mb kalimot ko,amb kalimot ko,mb kalimot ko,amb kalimot ko
+real-0071,mana kag kaon?,mana kag kaon?,mana kag kaon?,mana kag kaon?,mana kag kaon?,mana kag kaon?,mana kag kaon?
+real-0190,"yooo, gaunsa ka?","yo, gaunsa ka?","yooo, gaunsa ka?","yooo, gaunsa ka?","you, gaunsa ka?","you, gaunsa ka?","yo, gaunsa ka?"
+real-0007,agad ra ko ninyo bai,agad ra ko ninyo bai,agad ra ko ninyo bai,agad ra ko ninyo bai,agad ra ko ninyo bai,agad ra ko ninyo bai,agad ra ko ninyo bai
+real-0029,boi nakay copy atong assignment? pa send ko plsss,boi naa kay copy atong assignment? pa send ko please,boi nakay copy atong assignment? pa send ko plsss,boi nakay copy atong assignment? pa send ko plsss,boi nakay copy atong assignment? pa send ko plsss,boi nakay copy atong assignment? pa send ko please,boi nakay copy atong assignment? pa send ko please
+real-0164,bai ganahan kay ko sa ako gi order bai,bai ganahan kaayo ko sa ako gi order bai,bai ganahan kay ko sa ako gi order bai,bai ganahan kay ko sa ako gi order bai,bai ganahan kay ko sa ako gi order bai,bai ganahan kay ko sa ako gi order bai,bai ganahan kay ko sa ako gi order bai

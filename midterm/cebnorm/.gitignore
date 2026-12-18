@@ -1,0 +1,11 @@
+# model weights / checkpoints (too large for GitHub)
+*.safetensors
+*.pt
+*.pth
+*.bin
+# third-party dataset, re-clone per README
+data/raw/phcodeswitch/*
+!data/raw/phcodeswitch/.gitkeep
+.cache/
+.gradio/
+.ipynb_checkpoints/

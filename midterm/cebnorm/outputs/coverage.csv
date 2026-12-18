@@ -1,0 +1,272 @@
+full,short,family,hits,status
+lang,lng,F1,285,ok
+dili,dli,F1,374,ok
+karon,krn,F1,265,ok
+wala,wla,F1,332,ok
+kana,kna,F1,15,ok
+ganahan,gnhn,F1,98,ok
+ganahan,ganhan,F1,98,ok
+salamat,slmt,F1,40,ok
+salamat,slamat,F1,40,ok
+kinsa,knsa,F1,136,ok
+diri,dri,F1,38,ok
+didto,dto,F1,106,ok
+diha,dha,F1,63,ok
+dinhi,dnhi,F1,25,ok
+pud,pd,F1,72,ok
+sad,sd,F1,26,ok
+jud,jd,F1,95,ok
+gyud,gyd,F1,142,ok
+man,mn,F1,307,ok
+lagi,lgi,F1,13,ok
+sige,sge,F1,62,ok
+siya,sya,F1,421,ok
+niya,nya,F1,299,ok
+mangaon,mngaon,F1,8,ok
+magkita,mgkita,F1,9,ok
+nimo,nmo,F1,82,ok
+nako,nko,F1,238,ok
+ninyo,nnyo,F1,33,ok
+imong,imng,F1,173,ok
+akong,akng,F1,867,ok
+ilang,ilng,F1,443,ok
+tanan,tnn,F1,153,ok
+tanan,tnan,F1,153,ok
+daghan,dghn,F1,133,ok
+daghan,dghan,F1,133,ok
+gamay,gmay,F1,44,ok
+hinay,hnay,F1,18,ok
+balay,blay,F1,143,ok
+klase,klse,F1,81,ok
+buntag,bntag,F1,119,ok
+hapon,hpon,F1,52,ok
+kagahapon,kghapon,F1,41,ok
+adlaw,adlw,F1,253,ok
+kapoy,kpoy,F1,69,ok
+nindot,nndot,F1,97,ok
+sakto,skto,F1,19,ok
+gusto,gsto,F1,97,ok
+ngano,ngno,F1,15,ok
+nganong,ngnong,F1,44,ok
+tingali,tngali,F1,5,ok
+murag,mrag,F1,110,ok
+basin,bsin,F1,56,ok
+para,pra,F1,219,ok
+kay,ky,F1,586,ok
+kumusta,kmusta,F1,30,ok
+nakauli,nkauli,F1,4,low
+nakakaon,nkakaon,F1,3,low
+maglakaw,mglakaw,F1,9,ok
+mangayo,mngayo,F1,4,low
+makaadto,mkaadto,F1,6,ok
+makauli,mkauli,F1,4,low
+makaabot,mkaabot,F1,5,ok
+unsa,nsa,F2,97,ok
+unsay,nsay,F2,62,ok
+unsaon,saon,F2,18,ok
+unsaon,nsaon,F2,18,ok
+unya,nya,F2,188,ok
+ikaw,kaw,F2,30,ok
+karon,ron,F2,265,ok
+wala,la,F2,332,ok
+ganahan,nahan,F2,98,ok
+ambot,mbot,F2,5,ok
+ambot,bot,F2,5,ok
+hulat,lat,F2,6,ok
+ayaw,yaw,F2,50,ok
+paminaw,minaw,F2,8,ok
+kanus-a,nusa,F2,6,ok
+amigo,migo,F2,80,ok
+amigo,mego,F2,80,ok
+amiga,miga,F2,11,ok
+amiga,mega,F2,11,ok
+ig-agaw,gaw,F2,4,low
+sige,ge,F2,62,ok
+sige,geh,F2,62,ok
+sige,g,F2,62,ok
+sulod,sud,F2,64,ok
+salamat,lamat,F2,40,ok
+dili,di,F2,374,ok
+unta,nta,F2,56,ok
+eskwelahan,skwelahan,F2,60,ok
+eskwela,skwela,F2,16,ok
+mangaon,ngaon,F2,8,ok
+tingali,ngali,F2,5,ok
+pare,pre,F2,1,low
+kumusta,musta,F2,30,ok
+sige,cge,F3,62,ok
+siya,cya,F3,421,ok
+sila,cla,F3,319,ok
+siguro,cguro,F3,18,ok
+siguro,cgro,F3,18,ok
+si,c,F3,720,ok
+kaayo,kaau,F3,287,ok
+kaayo,kau,F3,287,ok
+maayo,maau,F3,108,ok
+dili,dle,F3,374,ok
+lagi,lge,F3,13,ok
+basin,bacin,F3,56,ok
+please,pls,F5,12,ok
+please,plz,F5,12,ok
+thanks,tnx,F5,1,low
+thanks,thnx,F5,1,low
+thanks,thx,F5,1,low
+thank you,ty,F5,1,low
+thank you,tenkyu,F5,1,low
+because,bcoz,F5,8,ok
+because,coz,F5,8,ok
+because,cuz,F5,8,ok
+because,bcos,F5,8,ok
+because,bc,F5,8,ok
+busy,bc,F5,17,ok
+you,u,F5,14,ok
+your,ur,F5,2,low
+are,r,F5,5,ok
+why,y,F5,2,low
+what,wat,F5,5,ok
+what,wht,F5,5,ok
+where,wer,F5,2,low
+when,wen,F5,2,low
+tomorrow,tmr,F5,5,ok
+tomorrow,tmrw,F5,5,ok
+love,luv,F5,10,ok
+happy,hapi,F5,8,ok
+sorry,sori,F5,5,ok
+sorry,sry,F5,5,ok
+really,rly,F5,2,low
+people,ppl,F5,8,ok
+message,msg,F5,11,ok
+text,txt,F5,13,ok
+picture,pic,F5,5,ok
+pictures,pics,F5,1,low
+okay,k,F5,21,ok
+okay,kk,F5,21,ok
+okay,oks,F5,21,ok
+okay,oki,F5,21,ok
+okay,okie,F5,21,ok
+okay,okey,F5,21,ok
+alright,ayt,F5,1,low
+alright,alr,F5,1,low
+about,abt,F5,7,ok
+birthday,bday,F5,13,ok
+congratulations,gratz,F5,1,low
+congratulations,grats,F5,1,low
+congratulations,congrats,F5,1,low
+congratulations,congratz,F5,1,low
+seriously,srsly,F5,2,low
+probably,prolly,F5,1,low
+favorite,fave,F5,2,low
+favorite,fav,F5,2,low
+schedule,sched,F5,14,ok
+just,jst,F5,13,ok
+know,knw,F5,5,ok
+don't,dnt,F5,3,low
+nothing,nthng,F5,2,low
+something,smthng,F5,4,low
+something,smth,F5,4,low
+something,sumthing,F5,4,low
+school,skul,F5,28,ok
+phone,fone,F5,5,ok
+answer,ans,F5,3,low
+tonight,tnyt,F5,1,low
+with,w,F5,6,ok
+with,w/,F5,6,ok
+without,wo,F5,2,low
+without,w/o,F5,2,low
+anyway,anw,F5,1,low
+good morning,gm,F5,2,low
+good night,gn,F5,1,low
+right now,rn,F5,6,ok
+never mind,nvm,F5,1,low
+see you,cu,F5,1,low
+mao na,maona,F6,12,ok
+mao ra,maora,F6,6,ok
+mao ba,maoba,F6,2,low
+naa ka,naaka,F6,4,low
+asa ka,asaka,F6,10,ok
+asa man,asaman,F6,9,ok
+asa na,asana,F6,2,low
+wala ko,wako,F6,14,ok
+wala ko,walako,F6,14,ok
+wala na,wana,F6,31,ok
+wala na,walana,F6,31,ok
+unsa man,saman,F6,13,ok
+dili ko,diko,F6,50,ok
+dili na,dina,F6,29,ok
+sige na,cgena,F6,1,low
+sige lang,gelang,F6,5,ok
+sige lang,cgelang,F6,5,ok
+ayaw na,ayawna,F6,9,ok
+ayaw na,yawna,F6,9,ok
+ayaw na,ayna,F6,9,ok
+ikaw ra,kawra,F6,4,low
+hala ka,laka,F6,2,low
+unya na,nyana,F6,3,low
+hinay-hinay,hinay2,F7,5,ok
+dali-dali,dali2,F7,3,low
+gamay-gamay,gamay2,F7,2,low
+lain-lain,lain2,F7,9,ok
+sige-sige,sige2,F7,3,low
+kaon-kaon,kaon2,F7,2,low
+lakaw-lakaw,lakaw2,F7,3,low
+duha-duha,duha2,F7,4,low
+istorya-istorya,istorya2,F7,2,low
+tagsa-tagsa,tagsa2,F7,5,ok
+usa-usa,usa2,F7,1,low
+balik-balik,balik2,F7,5,ok
+sakto,sak2,F7,19,ok
+gusto,gus2,F7,97,ok
+today,2day,F7,14,ok
+tonight,2nyt,F7,1,low
+tonight,ton8,F7,1,low
+tomorrow,2mrw,F7,5,ok
+to,2,F7,64,ok
+for,4,F7,24,ok
+forever,4ever,F7,2,low
+before,b4,F7,12,ok
+great,gr8,F7,1,low
+later,l8r,F7,14,ok
+wait,w8,F7,1,low
+everyone,every1,F7,2,low
+someone,some1,F7,6,ok
+anyone,any1,F7,1,low
+no one,no1,F7,1,low
+thank you,10q,F7,1,low
+ako,aq,F8,190,ok
+ako,aqo,F8,190,ok
+ako,akoh,F8,190,ok
+ko,q,F8,1452,ok
+salamat,zalamat,F8,40,ok
+salamat,xalamat,F8,40,ok
+sige,zige,F8,62,ok
+sige,xge,F8,62,ok
+siya,xa,F8,421,ok
+unsa,unza,F8,97,ok
+unsa,unxa,F8,97,ok
+unsa,unsah,F8,97,ok
+asa,aza,F8,70,ok
+asa,axa,F8,70,ok
+asa,asah,F8,70,ok
+kinsa,kinza,F8,136,ok
+kinsa,kinxa,F8,136,ok
+basin,bazin,F8,56,ok
+basta,bazta,F8,22,ok
+sus,zus,F8,1,low
+lisod,lizod,F8,98,ok
+kumusta,kumuzta,F8,30,ok
+kumusta,mzta,F8,30,ok
+kumusta,muzta,F8,30,ok
+kaayo,kaayoh,F8,287,ok
+kaayo,qaayo,F8,287,ok
+nako,nakoh,F8,238,ok
+ka,kah,F8,1113,ok
+na,nah,F8,1146,ok
+ra,rah,F8,183,ok
+pa,pah,F8,713,ok
+ta,tah,F8,205,ok
+kita,kitah,F8,49,ok
+kamo,kamoh,F8,34,ok
+mao,maoh,F8,195,ok
+dili,dilih,F8,374,ok
+wala,walah,F8,332,ok
+naa,naah,F8,412,ok

@@ -1,0 +1,25 @@
+test,system,family,shortcuts,fixed_%
+test_familiar,S0 no change,F1,548,0.0
+test_familiar,S0 no change,F2,100,0.0
+test_familiar,S0 no change,F3,152,0.0
+test_familiar,S0 no change,F4,9,0.0
+test_familiar,S0 no change,F5,18,0.0
+test_familiar,S0 no change,F6,12,0.0
+test_familiar,S1 dictionary,F1,548,100.0
+test_familiar,S1 dictionary,F2,100,82.0
+test_familiar,S1 dictionary,F3,152,100.0
+test_familiar,S1 dictionary,F4,9,100.0
+test_familiar,S1 dictionary,F5,18,88.9
+test_familiar,S1 dictionary,F6,12,100.0
+test_familiar,S2 ByT5,F1,548,99.5
+test_familiar,S2 ByT5,F2,100,89.0
+test_familiar,S2 ByT5,F3,152,100.0
+test_familiar,S2 ByT5,F4,9,100.0
+test_familiar,S2 ByT5,F5,18,72.2
+test_familiar,S2 ByT5,F6,12,91.7
+test_heldout_f7,S0 no change,F7,411,0.0
+test_heldout_f7,S1 dictionary,F7,411,0.0
+test_heldout_f7,S2 ByT5,F7,411,0.0
+test_heldout_f8,S0 no change,F8,987,0.0
+test_heldout_f8,S1 dictionary,F8,987,0.0
+test_heldout_f8,S2 ByT5,F8,987,0.3
