@@ -143,7 +143,7 @@ A dictionary beats a synthetic-only ByT5 on real messages (ERR 0.366 against 0.2
 ## Installation and Demo
 ```bash
 git clone https://github.com/keaneph/csc173.git
-cd csc173/midterm/cebnorm/demo
+cd csc173/midterm/demo
 pip install -r requirements.txt
 python app.py
 ```
